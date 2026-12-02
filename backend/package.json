@@ -1,0 +1,40 @@
+{
+  "name": "dhansutra-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DhanSutra app backend: Fastify API, evidence store, pipeline, AI Council; talks to the analysis engine in engine/",
+  "scripts": {
+    "dev": "tsx watch --clear-screen=false src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test --test-concurrency=1 test/contract.test.ts",
+    "contracts:check": "tsx scripts/check-contracts.ts",
+    "setup:engine": "node scripts/setup-engine.mjs",
+    "test:e2e": "node --import tsx --test --test-concurrency=1 --test-timeout=7200000 test/contract.test.ts test/council.test.ts test/e2e.test.ts",
+    "council:live": "tsx scripts/council-live.ts",
+    "ncrp:import": "tsx scripts/import-ncrp.ts",
+    "db:backup": "tsx scripts/db-backup.ts",
+    "db:restore": "tsx scripts/db-restore.ts"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "@fastify/multipart": "^10.1.9",
+    "@fastify/static": "^11.0.0",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "exceljs": "^4.4.0",
+    "fastify": "^5.12.8",
+    "jszip": "^3.10.2",
+    "pdfkit": "^0.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/pdfkit": "^0.17.7",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

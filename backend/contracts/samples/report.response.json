@@ -1,0 +1,16 @@
+{
+  "case": "CONTRACT-CHECK",
+  "masked": true,
+  "files": [
+    {
+      "format": "xlsx",
+      "path": "<out_dir>/CONTRACT-CHECK_masked.xlsx",
+      "sha256": "22e6b6f670f3d76910cdd22c9f7df74c2523f154243606c03c7d4c0fbf61d2b8"
+    },
+    {
+      "format": "pdf",
+      "path": "<out_dir>/CONTRACT-CHECK_masked.pdf",
+      "sha256": "ab51a4f4b198456446cc17ee6f2a5f3c68a51ff8193a35d7fb1d9e8a144148bd"
+    }
+  ]
+}

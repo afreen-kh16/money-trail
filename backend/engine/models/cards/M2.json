@@ -1,0 +1,59 @@
+{
+ "model": "M2",
+ "name": "Narration extractor",
+ "purpose": "Pull channel, UTR, counterparty name, VPA, IFSC, masked account, bank and purpose from narrations.",
+ "algorithm": "Bank-specific regex grammar first; linear-chain CRF (sklearn-crfsuite) for the rest.",
+ "data": "6,000 template narrations with augmentation (names truncated, case and separator changes); evaluated on 300 hand-reviewed sample rows.",
+ "metrics": {
+  "crf_train": {
+   "synthetic_narrations": 6000,
+   "holdout_token_f1": 1.0
+  },
+  "full": {
+   "rows": 300,
+   "micro_f1": 0.9985,
+   "tp": 1357,
+   "fp": 2,
+   "fn": 2,
+   "per_label_f1": {
+    "channel": 0.9967,
+    "utr": 1.0,
+    "name": 1.0,
+    "vpa": 1.0,
+    "ifsc": 1.0,
+    "acct_mask": 1.0,
+    "bank": 1.0,
+    "purpose": 0.9951
+   }
+  },
+  "crf_only": {
+   "rows": 300,
+   "micro_f1": 0.9803,
+   "tp": 1318,
+   "fp": 12,
+   "fn": 41,
+   "per_label_f1": {
+    "channel": 0.9967,
+    "utr": 0.983,
+    "name": 0.9908,
+    "vpa": 1.0,
+    "ifsc": 0.9398,
+    "acct_mask": 1.0,
+    "bank": 1.0,
+    "purpose": 0.9182
+   }
+  }
+ },
+ "limits": [
+  "Grammars cover the 7 sample bank families; other banks fall to the CRF."
+ ],
+ "failure_modes": [
+  "Purpose words such as 'P2P' are read as crypto-exit hints; an ordinary ICICI P2P transfer on a trail could be over-typed."
+ ],
+ "date": "2026-11-29",
+ "guardrails": [
+  "facts vs inferences: model outputs are labelled inferences",
+  "never trained on the 13 sample statements",
+  "seeds fixed (config.yaml)"
+ ]
+}

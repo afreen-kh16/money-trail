@@ -1,0 +1,45 @@
+{
+ "train_accounts": 14043,
+ "calibration_accounts": 1764,
+ "test_accounts": 1765,
+ "coefficients": {
+  "logit_R": 0.136,
+  "logit_p_gbm": 1.287,
+  "z_anom": 0.586,
+  "z_ppr": 0.069,
+  "taint_share": 0.05,
+  "log1p_rec": 0.072
+ },
+ "intercept": 0.139,
+ "ppr_stats": [
+  0.05433953011530432,
+  0.18661190637800515
+ ],
+ "models": {
+  "stack_lr_isotonic": {
+   "pr_auc": 1.0,
+   "brier": 0.0,
+   "high_precision": 1.0,
+   "high_recall": 1.0
+  },
+  "stack_lr_platt": {
+   "pr_auc": 1.0,
+   "brier": 0.0,
+   "high_precision": 1.0,
+   "high_recall": 1.0
+  },
+  "lightgbm_meta_isotonic": {
+   "pr_auc": 1.0,
+   "brier": 0.0,
+   "high_precision": 1.0,
+   "high_recall": 1.0
+  },
+  "rules_only_R_prime": {
+   "pr_auc": 0.9901,
+   "brier": 0.0733,
+   "high_precision": 0.9806,
+   "high_recall": 0.9806
+  }
+ },
+ "winner": "stack_lr_isotonic"
+}

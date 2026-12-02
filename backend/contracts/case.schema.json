@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dhansutra.local/contracts/case.schema.json",
+  "title": "Case analysis, cross-case alerts, reports (contract 1.1)",
+  "$defs": {
+    "CrossCaseAlert": {
+      "type": "object", "required": ["alert_id", "entity_id", "entity_type", "cases", "recurrence"],
+      "properties": { "alert_id": { "type": "string" }, "entity_id": { "type": "string" }, "entity_type": { "type": "string" },
+        "entity_display": { "type": ["string", "null"] },
+        "cases": { "type": "array", "minItems": 2, "items": { "type": "object", "required": ["case", "role", "role_weight"] } },
+        "recurrence": { "type": "number" }, "trigger_case": { "type": ["string", "null"] }, "created_utc": { "type": "string" } }
+    },
+    "AnalyzeResult": {
+      "type": "object",
+      "required": ["case", "statements", "column_mappings", "balance_checks", "complaints", "trail_edges", "trails", "account_risks", "sleeper_clusters",
+                   "entities", "relations", "infra_findings", "correlations", "request_suggestions", "crosscase_alerts", "generated_utc"],
+      "properties": {
+        "case": { "type": "string" },
+        "statements": { "type": "array", "items": { "$ref": "ingest.schema.json#/$defs/Statement" } },
+        "column_mappings": { "type": "array", "items": { "$ref": "ingest.schema.json#/$defs/ColumnMapping" } },
+        "balance_checks": { "type": "array", "items": { "$ref": "ingest.schema.json#/$defs/BalanceCheck" } },
+        "mapping_reviews": { "type": "array" },
+        "complaints": { "type": "array", "items": { "$ref": "ingest.schema.json#/$defs/Complaint" } },
+        "trail_edges": { "type": "array", "items": { "$ref": "trail.schema.json#/$defs/LinkEdge" } },
+        "trails": { "type": "array", "items": { "$ref": "trail.schema.json#/$defs/Trail" } },
+        "ncrp_reconciliation": { "type": "array" },
+        "account_risks": { "type": "array", "items": { "$ref": "risk.schema.json#/$defs/AccountRisk" } },
+        "sleeper_clusters": { "type": "array", "items": { "$ref": "risk.schema.json#/$defs/SleeperCluster" } },
+        "entities": { "type": "array", "items": { "$ref": "infra.schema.json#/$defs/Entity" } },
+        "relations": { "type": "array", "items": { "$ref": "infra.schema.json#/$defs/Relation" } },
+        "infra_findings": { "type": "array", "items": { "$ref": "infra.schema.json#/$defs/InfraFinding" } },
+        "infra_links": { "type": "array" },
+        "correlations": { "type": "array", "items": { "$ref": "infra.schema.json#/$defs/Correlation" } },
+        "operator_subscribers": { "type": "array" },
+        "request_suggestions": { "type": "array", "items": { "$ref": "infra.schema.json#/$defs/RequestSuggestion" } },
+        "crosscase_alerts": { "type": "array", "items": { "$ref": "#/$defs/CrossCaseAlert" } },
+        "generated_utc": { "type": "string" }
+      }
+    },
+    "CrossCaseList": {
+      "type": "object", "required": ["alerts", "case_memory_version"],
+      "properties": { "alerts": { "type": "array", "items": { "$ref": "#/$defs/CrossCaseAlert" } }, "case_memory_version": { "type": "string" } }
+    },
+    "CaseReport": {
+      "description": "POST /v1/case/{id}/report is not wrapped in an envelope.",
+      "type": "object", "required": ["case", "masked", "files"],
+      "properties": { "case": { "type": "string" }, "masked": { "type": "boolean" },
+        "files": { "type": "array", "items": { "type": "object", "required": ["format", "path", "sha256"],
+          "properties": { "format": { "enum": ["pdf", "xlsx"] }, "path": { "type": "string" }, "sha256": { "$ref": "common.schema.json#/$defs/Sha256" } } } } }
+    }
+  }
+}

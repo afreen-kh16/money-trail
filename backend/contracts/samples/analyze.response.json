@@ -1,0 +1,1479 @@
+{
+  "contract_version": "1.1",
+  "engine_version": "0.1.0",
+  "model_versions": {
+    "M1": "m1-8758d41f57",
+    "M2": "m2-f3d3e7a976",
+    "M3": "m3-4c71855db8",
+    "M6": "m6-5e67a5db54",
+    "M7": "m7-ddeefa3bbe",
+    "M8": "m8-946d8cb035",
+    "M9": "m9-566ee36205",
+    "M10": "m10-6454d1cd7c",
+    "M4": "fifo-libr-1",
+    "M5": "rules-blueprint-11"
+  },
+  "case_memory_version": "cm-empty",
+  "run_id": "chk_run_1",
+  "overrides_applied": {},
+  "warnings": [],
+  "result": {
+    "case": "CONTRACT-CHECK",
+    "statements": [
+      {
+        "statement_id": "st_0bf8264cb183",
+        "file_sha256": "0bf8264cb183f236dc6d721ac74ec178f2b1f831756f1e994d109d8092877643",
+        "bank": "SBI",
+        "layout_family": "xlsx",
+        "account": {
+          "account_id": "SBI:32784519066",
+          "number": "32784519066",
+          "holder": "Ramesh Kumar Sharma (demo)",
+          "ifsc": "SBIN0010532"
+        },
+        "period": {
+          "from": "01-09-2026",
+          "to": "15-11-2026"
+        },
+        "opening_balance": 742500,
+        "closing_balance": 342317,
+        "method": "xlsx",
+        "rows": 118,
+        "ocr_engine": null
+      },
+      {
+        "statement_id": "st_6527b3d8975b",
+        "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+        "bank": "HDFC",
+        "layout_family": "xlsx",
+        "account": {
+          "account_id": "HDFC:50200087431926",
+          "number": "50200087431926",
+          "holder": "M/s Shree Ganesh Traders",
+          "ifsc": "HDFC0004821"
+        },
+        "period": {
+          "from": "01-09-2026",
+          "to": "15-11-2026"
+        },
+        "opening_balance": 12340,
+        "closing_balance": 130820,
+        "method": "xlsx",
+        "rows": 141,
+        "ocr_engine": null
+      },
+      {
+        "statement_id": "st_b8940c223e67",
+        "file_sha256": "b8940c223e67b96fb77c0dd8aafbdaf83a1d90600acf1ce1823d66f822aca978",
+        "bank": "PNB",
+        "layout_family": "csv",
+        "account": {
+          "account_id": "PNB:4012000100093561",
+          "number": "4012000100093561",
+          "holder": "Sunita Devi (demo)",
+          "ifsc": "PUNB0401200"
+        },
+        "period": {
+          "from": "01-09-2026",
+          "to": "15-11-2026"
+        },
+        "opening_balance": 168000,
+        "closing_balance": 38047,
+        "method": "csv",
+        "rows": 109,
+        "ocr_engine": null
+      }
+    ],
+    "column_mappings": [
+      {
+        "statement_id": "st_0bf8264cb183",
+        "amount_mode": "debit_credit",
+        "date_format": "dd Mon yyyy",
+        "needs_review": false,
+        "columns": [
+          {
+            "index": 0,
+            "header": "Txn Date",
+            "sample_values": [
+              "01 Sep 2026",
+              "01 Sep 2026",
+              "01 Sep 2026"
+            ],
+            "role": "txn_date",
+            "confidence": 0.87,
+            "alternatives": [
+              {
+                "role": "value_date",
+                "confidence": 0.01
+              },
+              {
+                "role": "datetime",
+                "confidence": 0.01
+              }
+            ],
+            "overridden": false
+          },
+          {
+            "index": 1,
+            "header": "Value Date",
+            "sample_values": [
+              "01 Sep 2026",
+              "01 Sep 2026",
+              "01 Sep 2026"
+            ],
+            "role": "value_date",
+            "confidence": 0.87,
+            "alternatives": [
+              {
+                "role": "txn_date",
+                "confidence": 0.01
+              },
+              {
+                "role": "datetime",
+                "confidence": 0.01
+              }
+            ],
+            "overridden": false
+          },
+          {
+            "index": 2,
+            "header": "Description",
+            "sample_values": [
+              "TO TRANSFER-UPI/DR/624411100352/RELIANCE/IBKL/reliance6446@ybl/PAY-",
+              "BY TRANSFER-NEFT*UBIN0124072*UBINN26244100274*RSMML DEMO PVT -",
+              "TO TRANSFER-UPI/DR/624417101204/RELIANCE/SBIN/reliance1075@oksbi/PAY-"
+            ],
+            "role": "narration",
+            "confidence": 0.87,
+            "alternatives": [
+              {
+                "role": "datetime",
+                "confidence": 0.01
+              },
+              {
+                "role": "ref",
+                "confidence": 0.01
+              }
+            ],
+            "overridden": false
+          }
+        ],
+        "selection": {
+          "Q": 1,
+          "log_p": -0.975,
+          "lambda": 5
+        }
+      },
+      {
+        "statement_id": "st_6527b3d8975b",
+        "amount_mode": "debit_credit",
+        "date_format": "dd/mm/yy",
+        "needs_review": false,
+        "columns": [
+          {
+            "index": 0,
+            "header": "Date",
+            "sample_values": [
+              "15/09/26",
+              "15/09/26",
+              "16/09/26"
+            ],
+            "role": "txn_date",
+            "confidence": 0.87,
+            "alternatives": [
+              {
+                "role": "value_date",
+                "confidence": 0.01
+              },
+              {
+                "role": "narration",
+                "confidence": 0.01
+              }
+            ],
+            "overridden": false
+          },
+          {
+            "index": 1,
+            "header": "Narration",
+            "sample_values": [
+              "NEFT DR-SBIN0031447-R K ENTERPRISES-NETBANK, MUM-HDFCN26258124956-BILL",
+              "IMPS-625823125027-OM SAI MOBILE POIN-UTIB-XXXXXXX7415-PAYMENT",
+              "RTGS CR-INDB0579073-RAJESH JOSHI-INDBR20260915000124931"
+            ],
+            "role": "narration",
+            "confidence": 0.87,
+            "alternatives": [
+              {
+                "role": "ref",
+                "confidence": 0.01
+              },
+              {
+                "role": "balance",
+                "confidence": 0.01
+              }
+            ],
+            "overridden": false
+          },
+          {
+            "index": 2,
+            "header": "Chq./Ref.No.",
+            "sample_values": [
+              "HDFCN26258124956",
+              "0000625823125027",
+              "INDBR20260915000124931"
+            ],
+            "role": "ref",
+            "confidence": 0.87,
+            "alternatives": [
+              {
+                "role": "datetime",
+                "confidence": 0.01
+              },
+              {
+                "role": "serial",
+                "confidence": 0.01
+              }
+            ],
+            "overridden": false
+          }
+        ],
+        "selection": {
+          "Q": 1,
+          "log_p": -0.975,
+          "lambda": 5
+        }
+      },
+      {
+        "statement_id": "st_b8940c223e67",
+        "amount_mode": "suffix",
+        "date_format": "dd/mm/yyyy",
+        "needs_review": false,
+        "columns": [
+          {
+            "index": 0,
+            "header": "Txn No.",
+            "sample_values": [
+              "S4000011",
+              "S4000015",
+              "S4000023"
+            ],
+            "role": "serial",
+            "confidence": 0.3255,
+            "alternatives": [
+              {
+                "role": "txn_date",
+                "confidence": 0.1609
+              },
+              {
+                "role": "ref",
+                "confidence": 0.0709
+              }
+            ],
+            "overridden": false
+          },
+          {
+            "index": 1,
+            "header": "Txn Date",
+            "sample_values": [
+              "02/09/2026",
+              "02/09/2026",
+              "02/09/2026"
+            ],
+            "role": "txn_date",
+            "confidence": 0.87,
+            "alternatives": [
+              {
+                "role": "value_date",
+                "confidence": 0.01
+              },
+              {
+                "role": "narration",
+                "confidence": 0.01
+              }
+            ],
+            "overridden": false
+          },
+          {
+            "index": 2,
+            "header": "Description",
+            "sample_values": [
+              "UPI:624511102230:d7678@paytm:D MART",
+              "UPI:624517102694:irctc767@okaxis:IRCTC",
+              "UPI:624518102832:d7753@oksbi:D MART"
+            ],
+            "role": "narration",
+            "confidence": 0.87,
+            "alternatives": [
+              {
+                "role": "ref",
+                "confidence": 0.01
+              },
+              {
+                "role": "balance",
+                "confidence": 0.01
+              }
+            ],
+            "overridden": false
+          }
+        ],
+        "selection": {
+          "Q": 1,
+          "log_p": -2.236,
+          "lambda": 5
+        }
+      }
+    ],
+    "balance_checks": [
+      {
+        "statement_id": "st_0bf8264cb183",
+        "rows_total": 118,
+        "rows_pass": 118,
+        "pass_rate": 1,
+        "pass_rate_before_ocr_repair": 1,
+        "ocr_repairs": 0,
+        "closing_balance_matches": true,
+        "failures": []
+      },
+      {
+        "statement_id": "st_6527b3d8975b",
+        "rows_total": 141,
+        "rows_pass": 141,
+        "pass_rate": 1,
+        "pass_rate_before_ocr_repair": 1,
+        "ocr_repairs": 0,
+        "closing_balance_matches": true,
+        "failures": []
+      },
+      {
+        "statement_id": "st_b8940c223e67",
+        "rows_total": 109,
+        "rows_pass": 109,
+        "pass_rate": 1,
+        "pass_rate_before_ocr_repair": 1,
+        "ocr_repairs": 0,
+        "closing_balance_matches": true,
+        "failures": []
+      }
+    ],
+    "mapping_reviews": [],
+    "complaints": [
+      {
+        "file": "complaint_32710267642011_V1.md",
+        "ack_no": "32710267642011",
+        "victim_txns": [
+          {
+            "seq": 1,
+            "ts_local": "2026-09-18T14:05:00",
+            "precision": "minute",
+            "mode": "IMPS",
+            "utr": "626114130614",
+            "utr_form": "rrn",
+            "amount": 50000,
+            "beneficiary": "M/s Shree Ganesh Traders A/c 50200087431926 (HDFC0004821)",
+            "provenance": {
+              "file_name": "complaint_32710267642011_V1.md",
+              "line": 10
+            }
+          },
+          {
+            "seq": 2,
+            "ts_local": "2026-09-23T11:32:00",
+            "precision": "minute",
+            "mode": "NEFT",
+            "utr": "SBINN26266141568",
+            "utr_form": "neft",
+            "amount": 100000,
+            "beneficiary": "M/s Shree Ganesh Traders A/c 50200087431926 (HDFC0004821)",
+            "provenance": {
+              "file_name": "complaint_32710267642011_V1.md",
+              "line": 11
+            }
+          },
+          {
+            "seq": 3,
+            "ts_local": "2026-09-29T12:10:00",
+            "precision": "minute",
+            "mode": "RTGS",
+            "utr": "SBINR20260929000157320",
+            "utr_form": "rtgs",
+            "amount": 200000,
+            "beneficiary": "M/s Shree Ganesh Traders A/c 50200087431926 (HDFC0004821)",
+            "provenance": {
+              "file_name": "complaint_32710267642011_V1.md",
+              "line": 12
+            }
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "trademaxpro-global.com",
+            "raw": "trademaxpro-global.com"
+          },
+          {
+            "type": "other",
+            "value": "TradeMax Pro app",
+            "raw": "TradeMax Pro app"
+          },
+          {
+            "type": "phone",
+            "value": "+918302447715",
+            "raw": "WhatsApp +91 83024 47715"
+          }
+        ],
+        "complainant": "Ramesh Kumar Sharma (demo), Jaipur",
+        "category": "Online investment fraud (trading app / website)",
+        "victim_bank": "State Bank of India",
+        "victim_account": "32784519066",
+        "victim_ifsc": "SBIN0010532",
+        "total_loss": 575000
+      }
+    ],
+    "trail_edges": [
+      {
+        "edge_id": "e_st_0bf8264cb183:25>st_6527b3d8975b:9",
+        "from_account": "SBI:32784519066",
+        "to_account": "HDFC:50200087431926",
+        "debit_txn_id": "st_0bf8264cb183:25",
+        "credit_txn_id": "st_6527b3d8975b:9",
+        "utr": "626114130614",
+        "amount": 50000,
+        "ts_utc": "2026-09-18T08:30:00Z",
+        "channel": "IMPS",
+        "match_type": "utr_exact",
+        "p_link": 1,
+        "status": "fact",
+        "features": null,
+        "debit_provenance": {
+          "file_sha256": "0bf8264cb183f236dc6d721ac74ec178f2b1f831756f1e994d109d8092877643",
+          "file_name": "SBI_32784519066_Ramesh.xlsx",
+          "page": null,
+          "line": 34
+        },
+        "credit_provenance": {
+          "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+          "file_name": "HDFC_50200087431926_Ms.xlsx",
+          "page": null,
+          "line": 18
+        }
+      },
+      {
+        "edge_id": "e_st_0bf8264cb183:33>st_6527b3d8975b:32",
+        "from_account": "SBI:32784519066",
+        "to_account": "HDFC:50200087431926",
+        "debit_txn_id": "st_0bf8264cb183:33",
+        "credit_txn_id": "st_6527b3d8975b:32",
+        "utr": "SBINN26266141568",
+        "amount": 100000,
+        "ts_utc": "2026-09-22T18:30:00Z",
+        "channel": "NEFT",
+        "match_type": "utr_exact",
+        "p_link": 1,
+        "status": "fact",
+        "features": null,
+        "debit_provenance": {
+          "file_sha256": "0bf8264cb183f236dc6d721ac74ec178f2b1f831756f1e994d109d8092877643",
+          "file_name": "SBI_32784519066_Ramesh.xlsx",
+          "page": null,
+          "line": 42
+        },
+        "credit_provenance": {
+          "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+          "file_name": "HDFC_50200087431926_Ms.xlsx",
+          "page": null,
+          "line": 43
+        }
+      },
+      {
+        "edge_id": "e_st_0bf8264cb183:41>st_6527b3d8975b:57",
+        "from_account": "SBI:32784519066",
+        "to_account": "HDFC:50200087431926",
+        "debit_txn_id": "st_0bf8264cb183:41",
+        "credit_txn_id": "st_6527b3d8975b:57",
+        "utr": "SBINR20260929000157320",
+        "amount": 200000,
+        "ts_utc": "2026-09-28T18:30:00Z",
+        "channel": "RTGS",
+        "match_type": "utr_exact",
+        "p_link": 1,
+        "status": "fact",
+        "features": null,
+        "debit_provenance": {
+          "file_sha256": "0bf8264cb183f236dc6d721ac74ec178f2b1f831756f1e994d109d8092877643",
+          "file_name": "SBI_32784519066_Ramesh.xlsx",
+          "page": null,
+          "line": 50
+        },
+        "credit_provenance": {
+          "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+          "file_name": "HDFC_50200087431926_Ms.xlsx",
+          "page": null,
+          "line": 66
+        }
+      }
+    ],
+    "trails": [
+      {
+        "case": "CONTRACT-CHECK",
+        "victim_id": "V1",
+        "victim_utrs": [
+          "626114130614",
+          "SBINN26266141568",
+          "SBINR20260929000157320"
+        ],
+        "amount": 575000,
+        "rooted_amount": 500000,
+        "first_beneficiaries": [
+          "HDFC:50200087431926"
+        ],
+        "edge_ids": [
+          "root_626114130614",
+          "root_SBINN26266141568",
+          "root_SBINR20260929000157320"
+        ],
+        "edges": [
+          {
+            "edge_id": "root_626114130614",
+            "hop_level": 1,
+            "from": {
+              "external": "victim V1"
+            },
+            "to": {
+              "account_id": "HDFC:50200087431926"
+            },
+            "debit_txn_id": null,
+            "credit_txn_id": "st_6527b3d8975b:9",
+            "utr": "626114130614",
+            "amount": 50000,
+            "victim_amount": 50000,
+            "ts_utc": "2026-09-18T08:30:00Z",
+            "channel": "IMPS",
+            "match_type": "utr_exact",
+            "match_score": 1,
+            "status": "fact",
+            "origin_breakdown": [
+              {
+                "case": "CONTRACT-CHECK",
+                "victim_utr": "626114130614",
+                "amount": 50000
+              }
+            ],
+            "prorata_amount": 50000,
+            "provenance": {
+              "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+              "file_name": "HDFC_50200087431926_Ms.xlsx",
+              "page": null,
+              "line": 18,
+              "txn_id": "st_6527b3d8975b:9"
+            }
+          },
+          {
+            "edge_id": "root_SBINN26266141568",
+            "hop_level": 1,
+            "from": {
+              "external": "victim V1"
+            },
+            "to": {
+              "account_id": "HDFC:50200087431926"
+            },
+            "debit_txn_id": null,
+            "credit_txn_id": "st_6527b3d8975b:32",
+            "utr": "SBINN26266141568",
+            "amount": 100000,
+            "victim_amount": 100000,
+            "ts_utc": "2026-09-22T18:30:00Z",
+            "channel": "NEFT",
+            "match_type": "utr_exact",
+            "match_score": 1,
+            "status": "fact",
+            "origin_breakdown": [
+              {
+                "case": "CONTRACT-CHECK",
+                "victim_utr": "SBINN26266141568",
+                "amount": 100000
+              }
+            ],
+            "prorata_amount": 100000,
+            "provenance": {
+              "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+              "file_name": "HDFC_50200087431926_Ms.xlsx",
+              "page": null,
+              "line": 43,
+              "txn_id": "st_6527b3d8975b:32"
+            }
+          },
+          {
+            "edge_id": "root_SBINR20260929000157320",
+            "hop_level": 1,
+            "from": {
+              "external": "victim V1"
+            },
+            "to": {
+              "account_id": "HDFC:50200087431926"
+            },
+            "debit_txn_id": null,
+            "credit_txn_id": "st_6527b3d8975b:57",
+            "utr": "SBINR20260929000157320",
+            "amount": 200000,
+            "victim_amount": 200000,
+            "ts_utc": "2026-09-28T18:30:00Z",
+            "channel": "RTGS",
+            "match_type": "utr_exact",
+            "match_score": 1,
+            "status": "fact",
+            "origin_breakdown": [
+              {
+                "case": "CONTRACT-CHECK",
+                "victim_utr": "SBINR20260929000157320",
+                "amount": 200000
+              }
+            ],
+            "prorata_amount": 200000,
+            "provenance": {
+              "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+              "file_name": "HDFC_50200087431926_Ms.xlsx",
+              "page": null,
+              "line": 66,
+              "txn_id": "st_6527b3d8975b:57"
+            }
+          }
+        ],
+        "exits": [
+          {
+            "type": "external_needs_bank_request",
+            "amount": 500000,
+            "prorata_amount": 499999.85
+          }
+        ],
+        "still_in_accounts": [],
+        "traced_pct": 86.96,
+        "conservation_error_pct": 0,
+        "accounts_reached": [
+          "HDFC:50200087431926"
+        ],
+        "max_hop": 2
+      }
+    ],
+    "ncrp_reconciliation": [
+      {
+        "victim_id": "V1",
+        "ack_no": "32710267642011",
+        "ncrp_rows": 68,
+        "our_hops_with_utr": 21,
+        "matched_hops": 13,
+        "ncrp_only_hops": 55,
+        "ours_only_hops": 8,
+        "sum_ours_on_matched": 408080,
+        "sum_ncrp_on_matched": 487050,
+        "mean_abs_diff": 14257.69,
+        "within_1pct_of_loss": 0.3846
+      }
+    ],
+    "account_risks": [
+      {
+        "account_id": "HDFC:50200087431926",
+        "holder": "M/s Shree Ganesh Traders",
+        "is_victim": false,
+        "indicators": [
+          {
+            "id": "rapid_in_out",
+            "label": "Rapid in-out",
+            "group": "behavioural",
+            "raw": 1,
+            "lo": 0.3,
+            "hi": 0.8,
+            "weight": 0.7,
+            "score": 0.8249,
+            "explanation": "RIO 1.00, pass-through 0.97",
+            "evidence_txn_ids": [
+              "st_6527b3d8975b:1",
+              "st_6527b3d8975b:4",
+              "st_6527b3d8975b:6"
+            ]
+          },
+          {
+            "id": "many_small_credits",
+            "label": "Many small credits, unrelated senders",
+            "group": "behavioural",
+            "raw": 11.9394,
+            "lo": 5,
+            "hi": 30,
+            "weight": 0.5,
+            "score": 0.2776,
+            "explanation": "12 new senders in 7 days, entropy 0.99, gated by RIO",
+            "evidence_txn_ids": []
+          },
+          {
+            "id": "round_figure_layering",
+            "label": "Round-figure layering",
+            "group": "behavioural",
+            "raw": 0.023,
+            "lo": 0.3,
+            "hi": 0.7,
+            "weight": 0.45,
+            "score": 0,
+            "explanation": "1% of debits are round thousands, 2% sit just under 10k/50k/2L/10L",
+            "evidence_txn_ids": [
+              "st_6527b3d8975b:10",
+              "st_6527b3d8975b:74"
+            ]
+          }
+        ],
+        "legitimacy": {
+          "L": 0.3219,
+          "components": {
+            "coverage": 0.5,
+            "business_hours_share": 0.578,
+            "retention": 0.0263,
+            "cp_tenure": 0.1833
+          }
+        },
+        "rule_score": 0.9534,
+        "rule_band": "high",
+        "rule_detail": {
+          "R_beh": 0.6361,
+          "R_evid": 0.9,
+          "L": 0.3219,
+          "R_prime": 0.9534,
+          "rule_band": "high",
+          "contrib": {
+            "rapid_in_out": 0.0417,
+            "many_small_credits": 0.0049,
+            "round_figure_layering": 0,
+            "dormant_active": 0,
+            "repeated_counterparties": 0,
+            "out_of_pattern_flow": 0,
+            "victim_proximity": 0.4197,
+            "cash_crypto_exit": 0,
+            "atm_spread": 0,
+            "night_activity": 0,
+            "new_account": 0
+          },
+          "lawful_fact": false
+        },
+        "ml": {
+          "p_mule": 0.9999,
+          "model": "lightgbm",
+          "reasons": [
+            {
+              "feature": "rio",
+              "text": "100% of credited money left within 24 h (+4.61)",
+              "shap": 4.6101,
+              "value": 1,
+              "evidence_txn_ids": [
+                "st_6527b3d8975b:1",
+                "st_6527b3d8975b:4",
+                "st_6527b3d8975b:6"
+              ]
+            },
+            {
+              "feature": "uniq_out",
+              "text": "uniq out 9.00 (+4.43)",
+              "shap": 4.4265,
+              "value": 9,
+              "evidence_txn_ids": []
+            },
+            {
+              "feature": "dwell_p90_h",
+              "text": "dwell p90 h 5.90 (+1.62)",
+              "shap": 1.6237,
+              "value": 5.9,
+              "evidence_txn_ids": [
+                "st_6527b3d8975b:1",
+                "st_6527b3d8975b:4",
+                "st_6527b3d8975b:6"
+              ]
+            }
+          ]
+        },
+        "anomaly": {
+          "score": 0.5203,
+          "z": 1.9
+        },
+        "graph": {
+          "ppr": 1,
+          "ppr_z": null,
+          "roles": {
+            "layer": 0.0873,
+            "cash_out": 0.7704,
+            "crypto_exit": 0,
+            "hub": 0,
+            "frozen": 0.1423
+          }
+        },
+        "taint_share": 0.1109,
+        "recurrence": 0,
+        "fused": {
+          "p": 1,
+          "terms": {
+            "logit_R": 0.411,
+            "logit_p_gbm": 11.854,
+            "z_anom": 1.113,
+            "z_ppr": 0.351,
+            "taint_share": 0.006,
+            "log1p_rec": 0
+          }
+        },
+        "final_band": "high",
+        "band_source": "fusion",
+        "band_reason": "fusion: P = 1.0; strongest indicators: Victim proximity (1.00); Rapid in-out (0.82); Many small credits, unrelated senders (0.28)",
+        "victim_hop": 1,
+        "lawful_fact": false,
+        "kyc": null
+      },
+      {
+        "account_id": "PNB:4012000100093561",
+        "holder": "Sunita Devi (demo)",
+        "is_victim": false,
+        "indicators": [
+          {
+            "id": "rapid_in_out",
+            "label": "Rapid in-out",
+            "group": "behavioural",
+            "raw": 0,
+            "lo": 0.3,
+            "hi": 0.8,
+            "weight": 0.7,
+            "score": 0,
+            "explanation": "RIO 0.00, pass-through 4.61",
+            "evidence_txn_ids": []
+          },
+          {
+            "id": "many_small_credits",
+            "label": "Many small credits, unrelated senders",
+            "group": "behavioural",
+            "raw": 0,
+            "lo": 5,
+            "hi": 30,
+            "weight": 0.5,
+            "score": 0,
+            "explanation": "1 new senders in 7 days, entropy -0.00, gated by RIO",
+            "evidence_txn_ids": []
+          },
+          {
+            "id": "round_figure_layering",
+            "label": "Round-figure layering",
+            "group": "behavioural",
+            "raw": 0.0377,
+            "lo": 0.3,
+            "hi": 0.7,
+            "weight": 0.45,
+            "score": 0,
+            "explanation": "4% of debits are round thousands, 0% sit just under 10k/50k/2L/10L",
+            "evidence_txn_ids": [
+              "st_b8940c223e67:29",
+              "st_b8940c223e67:32",
+              "st_b8940c223e67:39"
+            ]
+          }
+        ],
+        "legitimacy": {
+          "L": 0.4022,
+          "components": {
+            "coverage": 0.8158,
+            "business_hours_share": 0.7736,
+            "retention": 0,
+            "cp_tenure": 0.0192
+          }
+        },
+        "rule_score": 0.2467,
+        "rule_band": "low",
+        "rule_detail": {
+          "R_beh": 0.3089,
+          "R_evid": 0,
+          "L": 0.4022,
+          "R_prime": 0.2467,
+          "rule_band": "low",
+          "contrib": {
+            "rapid_in_out": 0,
+            "many_small_credits": 0,
+            "round_figure_layering": 0,
+            "dormant_active": 0,
+            "repeated_counterparties": 0.2467,
+            "out_of_pattern_flow": 0,
+            "victim_proximity": 0,
+            "cash_crypto_exit": 0,
+            "atm_spread": 0,
+            "night_activity": 0,
+            "new_account": 0
+          },
+          "lawful_fact": false
+        },
+        "ml": {
+          "p_mule": 0.003,
+          "model": "lightgbm",
+          "reasons": [
+            {
+              "feature": "hhi_out",
+              "text": "outgoing concentration (HHI) 0.37 (+1.50)",
+              "shap": 1.5006,
+              "value": 0.3662,
+              "evidence_txn_ids": [
+                "st_b8940c223e67:29",
+                "st_b8940c223e67:32",
+                "st_b8940c223e67:39"
+              ]
+            },
+            {
+              "feature": "uniq_out",
+              "text": "uniq out 103.00 (+1.05)",
+              "shap": 1.0456,
+              "value": 103,
+              "evidence_txn_ids": []
+            },
+            {
+              "feature": "cp_tenure",
+              "text": "cp tenure 0.02 (+0.95)",
+              "shap": 0.9537,
+              "value": 0.0192,
+              "evidence_txn_ids": []
+            }
+          ]
+        },
+        "anomaly": {
+          "score": 0.4756,
+          "z": 0.878
+        },
+        "graph": {
+          "ppr": 0,
+          "ppr_z": null,
+          "roles": null
+        },
+        "taint_share": 0,
+        "recurrence": 0,
+        "fused": {
+          "p": 0,
+          "terms": {
+            "logit_R": -0.152,
+            "logit_p_gbm": -7.473,
+            "z_anom": 0.514,
+            "z_ppr": -0.02,
+            "taint_share": 0,
+            "log1p_rec": 0
+          }
+        },
+        "final_band": "low",
+        "band_source": "fusion",
+        "band_reason": "fusion: P = 0.0; strongest indicators: Repeated counterparties (0.62)",
+        "victim_hop": null,
+        "lawful_fact": false,
+        "kyc": null
+      },
+      {
+        "account_id": "SBI:32784519066",
+        "holder": "Ramesh Kumar Sharma (demo)",
+        "is_victim": true,
+        "indicators": [
+          {
+            "id": "rapid_in_out",
+            "label": "Rapid in-out",
+            "group": "behavioural",
+            "raw": 0,
+            "lo": 0.3,
+            "hi": 0.8,
+            "weight": 0.7,
+            "score": 0,
+            "explanation": "RIO 0.00, pass-through 2.54",
+            "evidence_txn_ids": []
+          },
+          {
+            "id": "many_small_credits",
+            "label": "Many small credits, unrelated senders",
+            "group": "behavioural",
+            "raw": 0,
+            "lo": 5,
+            "hi": 30,
+            "weight": 0.5,
+            "score": 0,
+            "explanation": "1 new senders in 7 days, entropy -0.00, gated by RIO",
+            "evidence_txn_ids": []
+          },
+          {
+            "id": "round_figure_layering",
+            "label": "Round-figure layering",
+            "group": "behavioural",
+            "raw": 0.0435,
+            "lo": 0.3,
+            "hi": 0.7,
+            "weight": 0.45,
+            "score": 0,
+            "explanation": "4% of debits are round thousands, 0% sit just under 10k/50k/2L/10L",
+            "evidence_txn_ids": [
+              "st_0bf8264cb183:25",
+              "st_0bf8264cb183:33",
+              "st_0bf8264cb183:41"
+            ]
+          }
+        ],
+        "legitimacy": {
+          "L": 0.3943,
+          "components": {
+            "coverage": 0.7632,
+            "business_hours_share": 0.7876,
+            "retention": 0,
+            "cp_tenure": 0.0263
+          }
+        },
+        "rule_score": 0.1857,
+        "rule_band": "low",
+        "rule_detail": {
+          "R_beh": 0.2313,
+          "R_evid": 0,
+          "L": 0.3943,
+          "R_prime": 0.1857,
+          "rule_band": "low",
+          "contrib": {
+            "rapid_in_out": 0,
+            "many_small_credits": 0,
+            "round_figure_layering": 0,
+            "dormant_active": 0,
+            "repeated_counterparties": 0.1857,
+            "out_of_pattern_flow": 0,
+            "victim_proximity": 0,
+            "cash_crypto_exit": 0,
+            "atm_spread": 0,
+            "night_activity": 0,
+            "new_account": 0
+          },
+          "lawful_fact": false
+        },
+        "ml": {
+          "p_mule": 0.0572,
+          "model": "lightgbm",
+          "reasons": [
+            {
+              "feature": "max_sum_dr_7d_log",
+              "text": "max sum dr 7d log 12.64 (+2.12)",
+              "shap": 2.115,
+              "value": 12.6391,
+              "evidence_txn_ids": []
+            },
+            {
+              "feature": "uniq_out",
+              "text": "uniq out 113.00 (+1.91)",
+              "shap": 1.9077,
+              "value": 113,
+              "evidence_txn_ids": []
+            },
+            {
+              "feature": "hhi_out",
+              "text": "outgoing concentration (HHI) 0.31 (+1.64)",
+              "shap": 1.6448,
+              "value": 0.3119,
+              "evidence_txn_ids": [
+                "st_0bf8264cb183:33",
+                "st_0bf8264cb183:41"
+              ]
+            }
+          ]
+        },
+        "anomaly": {
+          "score": 0.4756,
+          "z": 0.879
+        },
+        "graph": {
+          "ppr": 0,
+          "ppr_z": null,
+          "roles": {
+            "layer": 0.9703,
+            "cash_out": 0.0289,
+            "crypto_exit": 0,
+            "hub": 0,
+            "frozen": 0.0008
+          }
+        },
+        "taint_share": 0,
+        "recurrence": 0,
+        "fused": {
+          "p": null,
+          "terms": {}
+        },
+        "final_band": null,
+        "band_source": "victim",
+        "band_reason": "complainant (victim) account — kept out of mule banding",
+        "victim_hop": null,
+        "lawful_fact": false,
+        "kyc": null
+      }
+    ],
+    "sleeper_clusters": [],
+    "entities": [
+      {
+        "entity_id": "ip:203.0.113.200",
+        "type": "ip",
+        "value": "203.0.113.200",
+        "display": "203.0.113.200",
+        "attributes": {
+          "asn": "64502",
+          "as_name": "SHIELDCDN-DEMO",
+          "provider": "ShieldCDN (demo)",
+          "ip_type": "CDN / reverse proxy",
+          "country": "SG",
+          "region": "Singapore",
+          "reverse_dns": "edge-200.shieldcdn.example",
+          "version": "IPv4",
+          "note": "Hides origin. Not the operator's server.",
+          "case": "CASE-A",
+          "source": "resolution of trademaxpro-global.com at complaint time",
+          "in_complaint": true
+        },
+        "is_intermediary": true,
+        "indicative": true,
+        "sources": [
+          {
+            "file_sha256": "8fd48edf9558c5cd92d6feddda940330d308e256e3175c551af3d9c45303c61d",
+            "file_name": "ip_intel.csv",
+            "page": null,
+            "line": 2
+          },
+          {
+            "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+            "file_name": "dns_current_snapshot.json",
+            "page": null,
+            "line": null
+          },
+          {
+            "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+            "file_name": "passive_dns_history.csv",
+            "page": null,
+            "line": 4
+          }
+        ],
+        "intermediary_kind": "cdn"
+      },
+      {
+        "entity_id": "asn:AS64502",
+        "type": "asn",
+        "value": "AS64502",
+        "display": "AS64502",
+        "attributes": {
+          "name": "SHIELDCDN-DEMO"
+        },
+        "is_intermediary": false,
+        "indicative": false,
+        "sources": [
+          {
+            "file_sha256": "8fd48edf9558c5cd92d6feddda940330d308e256e3175c551af3d9c45303c61d",
+            "file_name": "ip_intel.csv",
+            "page": null,
+            "line": 2
+          },
+          {
+            "file_sha256": "8fd48edf9558c5cd92d6feddda940330d308e256e3175c551af3d9c45303c61d",
+            "file_name": "ip_intel.csv",
+            "page": null,
+            "line": 3
+          }
+        ]
+      },
+      {
+        "entity_id": "ip:2001:db8:4f2::200",
+        "type": "ip",
+        "value": "2001:db8:4f2::200",
+        "display": "2001:db8:4f2::200",
+        "attributes": {
+          "asn": "64502",
+          "as_name": "SHIELDCDN-DEMO",
+          "provider": "ShieldCDN (demo)",
+          "ip_type": "CDN / reverse proxy",
+          "country": "SG",
+          "region": "Singapore",
+          "version": "IPv6",
+          "note": "IPv6 of CDN edge"
+        },
+        "is_intermediary": true,
+        "indicative": true,
+        "sources": [
+          {
+            "file_sha256": "8fd48edf9558c5cd92d6feddda940330d308e256e3175c551af3d9c45303c61d",
+            "file_name": "ip_intel.csv",
+            "page": null,
+            "line": 3
+          },
+          {
+            "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+            "file_name": "dns_current_snapshot.json",
+            "page": null,
+            "line": null
+          }
+        ],
+        "intermediary_kind": "cdn"
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r0",
+        "from": "ip:203.0.113.200",
+        "to": "asn:AS64502",
+        "type": "announced_by",
+        "status": "fact",
+        "confidence": 1,
+        "valid_from": null,
+        "valid_to": null,
+        "evidence": [
+          {
+            "file_sha256": "8fd48edf9558c5cd92d6feddda940330d308e256e3175c551af3d9c45303c61d",
+            "file_name": "ip_intel.csv",
+            "page": null,
+            "line": 2
+          }
+        ],
+        "note": null
+      },
+      {
+        "relation_id": "r1",
+        "from": "ip:2001:db8:4f2::200",
+        "to": "asn:AS64502",
+        "type": "announced_by",
+        "status": "fact",
+        "confidence": 1,
+        "valid_from": null,
+        "valid_to": null,
+        "evidence": [
+          {
+            "file_sha256": "8fd48edf9558c5cd92d6feddda940330d308e256e3175c551af3d9c45303c61d",
+            "file_name": "ip_intel.csv",
+            "page": null,
+            "line": 3
+          }
+        ],
+        "note": null
+      },
+      {
+        "relation_id": "r2",
+        "from": "ip:198.51.100.23",
+        "to": "asn:AS64501",
+        "type": "announced_by",
+        "status": "fact",
+        "confidence": 1,
+        "valid_from": null,
+        "valid_to": null,
+        "evidence": [
+          {
+            "file_sha256": "8fd48edf9558c5cd92d6feddda940330d308e256e3175c551af3d9c45303c61d",
+            "file_name": "ip_intel.csv",
+            "page": null,
+            "line": 4
+          }
+        ],
+        "note": null
+      }
+    ],
+    "infra_findings": [
+      {
+        "finding_id": "origin_leak:trademaxpro-global.com",
+        "kind": "origin_leak",
+        "summary": "trademaxpro-global.com sits behind a CDN (203.0.113.200, 2001:db8:4f2::200); its origin leaks as 198.51.100.23 via 5 independent signals",
+        "entity_ids": [
+          "domain:trademaxpro-global.com",
+          "ip:198.51.100.23",
+          "ip:198.51.100.30"
+        ],
+        "relation_ids": [],
+        "evidence": {
+          "198.51.100.23": [
+            "CT certificate 9811999032 lists admin.trademaxpro-global.com",
+            "CT certificate 9811999032 lists pay.trademaxpro-global.com",
+            "admin.trademaxpro-global.com resolves outside the CDN (ORIGIN LEAK (not behind CDN))"
+          ],
+          "198.51.100.30": [
+            "SPF sender IP outside the CDN",
+            "mail.trademaxpro-global.com resolves outside the CDN (mail server, same /24 as origin)"
+          ],
+          "203.0.113.200": [
+            "CT certificate 9811200451 lists www.trademaxpro-global.com",
+            "CT certificate 9811999032 lists api.trademaxpro-global.com"
+          ]
+        },
+        "confidence": 0.969,
+        "indicative": true
+      },
+      {
+        "finding_id": "pivot:fintrade-max.com",
+        "kind": "pivot_domain",
+        "summary": "fintrade-max.com is in no complaint but links to goldensunrise-club.com (L = 0.58: cert_san, registrar_or_ns, registrar_or_ns)",
+        "entity_ids": [
+          "domain:fintrade-max.com",
+          "domain:goldensunrise-club.com"
+        ],
+        "relation_ids": [],
+        "confidence": 0.5791,
+        "evidence": [
+          {
+            "artifact": "certificate:9812450077",
+            "type": "cert_san",
+            "weight": 0.5678
+          },
+          {
+            "artifact": "nameserver:ns2.dnsowl-demo.com",
+            "type": "registrar_or_ns",
+            "weight": 0.0088
+          },
+          {
+            "artifact": "registrar:NameSilo, LLC",
+            "type": "registrar_or_ns",
+            "weight": 0.0088
+          }
+        ],
+        "indicative": false
+      }
+    ],
+    "infra_links": [
+      {
+        "from": "domain:earndaily-tasks.com",
+        "to": "domain:fintrade-max.com",
+        "score": 0.5047,
+        "shared": [
+          {
+            "artifact": "ip:198.51.100.24",
+            "type": "dedicated_vps_ip",
+            "weight": 0.5047
+          }
+        ]
+      },
+      {
+        "from": "domain:earndaily-tasks.com",
+        "to": "domain:trademaxpro-global.com",
+        "score": 0.25,
+        "shared": [
+          {
+            "artifact": "net24:198.51.100",
+            "type": "spf_mx_slash24",
+            "weight": 0.25
+          }
+        ]
+      },
+      {
+        "from": "domain:fintrade-max.com",
+        "to": "domain:goldensunrise-club.com",
+        "score": 0.5791,
+        "shared": [
+          {
+            "artifact": "certificate:9812450077",
+            "type": "cert_san",
+            "weight": 0.5678
+          },
+          {
+            "artifact": "nameserver:ns2.dnsowl-demo.com",
+            "type": "registrar_or_ns",
+            "weight": 0.0088
+          },
+          {
+            "artifact": "registrar:NameSilo, LLC",
+            "type": "registrar_or_ns",
+            "weight": 0.0088
+          }
+        ]
+      }
+    ],
+    "correlations": [],
+    "operator_subscribers": [],
+    "request_suggestions": [
+      {
+        "target_type": "bank",
+        "org": "HDFC Bank",
+        "identifiers": {
+          "account_no": "50200087431926",
+          "ifsc": "HDFC0004821"
+        },
+        "period": {
+          "from": "01-09-2026",
+          "to": "15-11-2026"
+        },
+        "utr_table": [
+          {
+            "utr": "HDFCN26261130891",
+            "ts": "2026-09-17T18:30:00Z",
+            "amount": 49020
+          },
+          {
+            "utr": "HDFCN26261131726",
+            "ts": "2026-09-17T18:30:00Z",
+            "amount": 63930
+          },
+          {
+            "utr": "626114130614",
+            "ts": "2026-09-18T08:30:00Z",
+            "amount": 50000
+          }
+        ],
+        "reason": "fusion: P = 1.0; strongest indicators: Victim proximity (1.00); Rapid in-out (0.82); Many small credits, unrelated senders (0.28)",
+        "related_entity_ids": [
+          "HDFC:50200087431926"
+        ],
+        "draft": {
+          "template": "bank_request_TEMPLATE.md",
+          "text": "To,\nThe Nodal Officer, HDFC Bank\n\nSub: Request for information in case FIR/Complaint No. CONTRACT-CHECK / NCRP 32710267642011 (cyber-enabled financial fraud)\nRef: Notice under Section 94 BNSS, 2023 (and Section 79 / 69 IT Act, 2000 where applicable)\n\nPlease provide for account 50200087431926 (IFSC HDFC0004821) for the period 01-09-2026 to 15-11-2026:\n1. Account opening form, KYC documents and authorised signatories\n2. Statement of account with full narration, UTR/RRN and counterparty details\n3. Internet / mobile banking and UPI login logs: date-time with time zone, source IP, source port, devi…"
+        },
+        "status": "draft — for officer approval, never sent by the engine"
+      },
+      {
+        "target_type": "bank",
+        "org": "Punjab National Bank",
+        "identifiers": {
+          "beneficiary_name": "RAKESH KUMAR",
+          "ifsc": "PUNB0063100"
+        },
+        "utr_table": [
+          {
+            "utr": "HDFCN26261130891",
+            "ts": "2026-09-17T18:30:00Z",
+            "amount": 49020
+          },
+          {
+            "utr": "626819147918",
+            "ts": "2026-09-25T13:30:00Z",
+            "amount": 24570
+          },
+          {
+            "utr": "HDFCN26269148823",
+            "ts": "2026-09-25T18:30:00Z",
+            "amount": 32540
+          }
+        ],
+        "reason": "external needs bank request: Rs 323,910 of victim money left the case statements here",
+        "related_entity_ids": [],
+        "draft": {
+          "template": "bank_request_TEMPLATE.md",
+          "text": "To,\nThe Nodal Officer, Punjab National Bank\n\nSub: Request for information in case FIR/Complaint No. CONTRACT-CHECK / NCRP 32710267642011 (cyber-enabled financial fraud)\nRef: Notice under Section 94 BNSS, 2023 (and Section 79 / 69 IT Act, 2000 where applicable)\n\nPlease provide for account credited by the UTRs below (beneficiary 'RAKESH KUMAR') (IFSC PUNB0063100) for the period 01-09-2026 to 15-11-2026:\n1. Account opening form, KYC documents and authorised signatories\n2. Statement of account with full narration, UTR/RRN and counterparty details\n3. Internet / mobile banking and UPI login logs: da…"
+        },
+        "status": "draft — for officer approval, never sent by the engine"
+      },
+      {
+        "target_type": "bank",
+        "org": "State Bank of India",
+        "identifiers": {
+          "beneficiary_name": "R K ENTERPRISES",
+          "ifsc": "SBIN0031447"
+        },
+        "utr_table": [
+          {
+            "utr": "626611141682",
+            "ts": "2026-09-23T05:30:00Z",
+            "amount": 81510
+          },
+          {
+            "utr": "HDFCN26272157440",
+            "ts": "2026-09-28T18:30:00Z",
+            "amount": 136840
+          }
+        ],
+        "reason": "external needs bank request: Rs 100,940 of victim money left the case statements here",
+        "related_entity_ids": [],
+        "draft": {
+          "template": "bank_request_TEMPLATE.md",
+          "text": "To,\nThe Nodal Officer, State Bank of India\n\nSub: Request for information in case FIR/Complaint No. CONTRACT-CHECK / NCRP 32710267642011 (cyber-enabled financial fraud)\nRef: Notice under Section 94 BNSS, 2023 (and Section 79 / 69 IT Act, 2000 where applicable)\n\nPlease provide for account credited by the UTRs below (beneficiary 'R K ENTERPRISES') (IFSC SBIN0031447) for the period 01-09-2026 to 15-11-2026:\n1. Account opening form, KYC documents and authorised signatories\n2. Statement of account with full narration, UTR/RRN and counterparty details\n3. Internet / mobile banking and UPI login logs: …"
+        },
+        "status": "draft — for officer approval, never sent by the engine"
+      }
+    ],
+    "crosscase_alerts": [],
+    "case_entities_registered": 8,
+    "linking": {
+      "tau": 0.5,
+      "block_window_hours": 72,
+      "vpa_aliases": {}
+    },
+    "generated_utc": "2026-11-29T00:26:35Z"
+  }
+}

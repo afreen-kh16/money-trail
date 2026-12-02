@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dhansutra.local/contracts/common.schema.json",
+  "title": "DhanSutra common types (contract 1.1, as returned by backend/engine)",
+  "$defs": {
+    "Sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "Provenance": {
+      "type": "object",
+      "properties": {
+        "file_sha256": { "type": ["string", "null"] },
+        "file_name": { "type": ["string", "null"] },
+        "page": { "type": ["number", "null"] },
+        "line": { "type": ["integer", "null"] },
+        "label": { "type": "string" }
+      }
+    },
+    "IndicatorId": {
+      "enum": ["rapid_in_out", "many_small_credits", "round_figure_layering", "dormant_active",
+               "repeated_counterparties", "out_of_pattern_flow", "victim_proximity",
+               "cash_crypto_exit", "atm_spread", "night_activity", "new_account"]
+    },
+    "OverrideSource": { "enum": ["officer", "ai_action"] },
+    "Overrides": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "column_map": { "type": "object", "additionalProperties": { "type": "object", "additionalProperties": { "type": "string" } } },
+        "row_exclusions": { "type": "array", "items": { "type": "object", "required": ["txn_id", "reason", "source"],
+          "properties": { "txn_id": { "type": "string" }, "reason": { "type": "string" }, "source": { "$ref": "#/$defs/OverrideSource" }, "action_id": { "type": "string" } } } },
+        "cell_corrections": { "type": "array", "items": { "type": "object", "required": ["txn_id", "field", "value", "reason", "source"],
+          "properties": { "txn_id": { "type": "string" }, "field": { "type": "string" }, "value": {}, "reason": { "type": "string" }, "source": { "$ref": "#/$defs/OverrideSource" }, "action_id": { "type": "string" } } } },
+        "indicator_params": { "type": "object", "propertyNames": { "$ref": "#/$defs/IndicatorId" },
+          "additionalProperties": { "type": "object", "properties": { "lo": { "type": "number" }, "hi": { "type": "number" }, "weight": { "type": "number" } }, "additionalProperties": false } },
+        "matching": { "type": "object", "properties": { "block_window_hours": { "type": "number" }, "link_threshold": { "type": "number" } }, "additionalProperties": false },
+        "entity_merges": { "type": "array", "items": { "type": "object", "required": ["entity_ids", "reason", "source"],
+          "properties": { "entity_ids": { "type": "array", "items": { "type": "string" }, "minItems": 2 }, "reason": { "type": "string" }, "source": { "$ref": "#/$defs/OverrideSource" }, "action_id": { "type": "string" } } } },
+        "link_decisions": { "type": "array", "items": { "type": "object", "required": ["edge_id", "decision", "officer_id"],
+          "properties": { "edge_id": { "type": "string" }, "decision": { "enum": ["confirm", "reject"] }, "officer_id": { "type": "string" } } } }
+      }
+    },
+    "Envelope": {
+      "type": "object",
+      "required": ["contract_version", "engine_version", "model_versions", "case_memory_version", "run_id", "overrides_applied", "warnings", "result"],
+      "properties": {
+        "contract_version": { "const": "1.1" },
+        "engine_version": { "type": "string" },
+        "model_versions": { "type": "object", "required": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M10"], "additionalProperties": { "type": "string" } },
+        "case_memory_version": { "type": "string" },
+        "run_id": { "type": "string", "minLength": 1 },
+        "overrides_applied": { "type": "object" },
+        "warnings": { "type": "array" },
+        "result": {}
+      }
+    },
+    "Health": {
+      "description": "GET /v1/health is not wrapped in an envelope.",
+      "type": "object",
+      "required": ["contract_version", "engine_version", "model_versions", "models_loaded", "ocr", "case_memory_version", "offline"],
+      "properties": {
+        "contract_version": { "const": "1.1" },
+        "engine_version": { "type": "string" },
+        "model_versions": { "type": "object", "additionalProperties": { "type": "string" } },
+        "models_loaded": { "type": "array", "items": { "type": "string" } },
+        "ocr": { "type": "object", "properties": { "paddleocr": { "type": "boolean" }, "tesseract": { "type": "boolean" } } },
+        "case_memory_version": { "type": "string" },
+        "offline": { "const": true }
+      }
+    },
+    "StreamLine": {
+      "oneOf": [
+        { "type": "object", "required": ["type", "stage"], "properties": { "type": { "const": "progress" }, "stage": { "type": "string" }, "done": { "type": "integer" }, "total": { "type": "integer" } } },
+        { "type": "object", "required": ["type", "error"], "properties": { "type": { "const": "error" }, "error": { "type": "string" } } },
+        { "type": "object", "required": ["type"], "properties": { "type": { "const": "result" } } }
+      ]
+    }
+  }
+}

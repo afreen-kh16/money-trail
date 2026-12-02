@@ -1,0 +1,105 @@
+{
+  "contract_version": "1.1",
+  "engine_version": "0.1.0",
+  "model_versions": {
+    "M1": "m1-8758d41f57",
+    "M2": "m2-f3d3e7a976",
+    "M3": "m3-4c71855db8",
+    "M6": "m6-5e67a5db54",
+    "M7": "m7-ddeefa3bbe",
+    "M8": "m8-946d8cb035",
+    "M9": "m9-566ee36205",
+    "M10": "m10-6454d1cd7c",
+    "M4": "fifo-libr-1",
+    "M5": "rules-blueprint-11"
+  },
+  "case_memory_version": "cm-empty",
+  "run_id": "chk_ing_6",
+  "overrides_applied": {},
+  "warnings": [],
+  "result": {
+    "kind": "bank_login",
+    "label": "obtained via legal process (simulated)",
+    "file": "bank_login_logs_demo_response.csv",
+    "events": [
+      {
+        "id": "bank:2",
+        "source": "bank_login",
+        "account": "50200087431926",
+        "ts_utc": "2026-09-28T08:14:30",
+        "ts_original": "2026-09-28 13:44:30",
+        "tz": "IST (+05:30)",
+        "ip": "198.51.100.150",
+        "port": 43122,
+        "what": "NET BANKING LOGIN",
+        "device": "DEV-7f3a91",
+        "provenance": {
+          "file_sha256": "c61edac8582a6b4a1f55c802dce8f97857f39c741bebcee401e4760c65a7c4f5",
+          "file_name": "bank_login_logs_demo_response.csv",
+          "page": null,
+          "line": 2,
+          "label": "obtained via legal process (simulated)"
+        }
+      },
+      {
+        "id": "bank:3",
+        "source": "bank_login",
+        "account": "50200087431926",
+        "ts_utc": "2026-10-03T16:40:11",
+        "ts_original": "2026-10-03 22:10:11",
+        "tz": "IST (+05:30)",
+        "ip": "203.0.113.77",
+        "port": 50771,
+        "what": "NET BANKING LOGIN",
+        "device": "DEV-7f3a91",
+        "provenance": {
+          "file_sha256": "c61edac8582a6b4a1f55c802dce8f97857f39c741bebcee401e4760c65a7c4f5",
+          "file_name": "bank_login_logs_demo_response.csv",
+          "page": null,
+          "line": 3,
+          "label": "obtained via legal process (simulated)"
+        }
+      },
+      {
+        "id": "bank:4",
+        "source": "bank_login",
+        "account": "50200087431926",
+        "ts_utc": "2026-10-06T11:35:40",
+        "ts_original": "2026-10-06 17:05:40",
+        "tz": "IST (+05:30)",
+        "ip": "203.0.113.77",
+        "port": 51002,
+        "what": "IMPS BENEFICIARY ADD",
+        "device": "DEV-7f3a91",
+        "provenance": {
+          "file_sha256": "c61edac8582a6b4a1f55c802dce8f97857f39c741bebcee401e4760c65a7c4f5",
+          "file_name": "bank_login_logs_demo_response.csv",
+          "page": null,
+          "line": 4,
+          "label": "obtained via legal process (simulated)"
+        }
+      },
+      {
+        "id": "bank:5",
+        "source": "bank_login",
+        "account": "39871045562",
+        "ts_utc": "2026-09-28T08:22:02",
+        "ts_original": "2026-09-28 13:52:02",
+        "tz": "IST (+05:30)",
+        "ip": "198.51.100.150",
+        "port": 43122,
+        "what": "NET BANKING LOGIN",
+        "device": "DEV-7f3a91",
+        "provenance": {
+          "file_sha256": "c61edac8582a6b4a1f55c802dce8f97857f39c741bebcee401e4760c65a7c4f5",
+          "file_name": "bank_login_logs_demo_response.csv",
+          "page": null,
+          "line": 5,
+          "label": "obtained via legal process (simulated)"
+        }
+      }
+    ],
+    "kyc": {},
+    "records": 7
+  }
+}

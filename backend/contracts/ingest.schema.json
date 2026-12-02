@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dhansutra.local/contracts/ingest.schema.json",
+  "title": "Ingest results (contract 1.1)",
+  "$defs": {
+    "Statement": {
+      "type": "object",
+      "required": ["statement_id", "file_sha256", "bank", "account", "period", "method", "rows"],
+      "properties": {
+        "statement_id": { "type": "string", "pattern": "^st_[0-9a-f]{12}$" },
+        "file_sha256": { "$ref": "common.schema.json#/$defs/Sha256" },
+        "bank": { "type": ["string", "null"] },
+        "layout_family": { "type": ["string", "null"] },
+        "account": { "type": "object", "required": ["account_id", "number"],
+          "properties": { "account_id": { "type": "string" }, "number": { "type": ["string", "null"] }, "holder": { "type": ["string", "null"] }, "ifsc": { "type": ["string", "null"] } } },
+        "period": { "type": "object", "properties": { "from": { "type": ["string", "null"] }, "to": { "type": ["string", "null"] } } },
+        "opening_balance": { "type": ["number", "null"] },
+        "closing_balance": { "type": ["number", "null"] },
+        "method": { "type": "string" },
+        "rows": { "type": "integer" },
+        "ocr_engine": { "type": ["string", "null"] }
+      }
+    },
+    "ColumnMapping": {
+      "type": "object",
+      "required": ["statement_id", "amount_mode", "needs_review", "columns"],
+      "properties": {
+        "statement_id": { "type": "string" },
+        "amount_mode": { "type": "string" },
+        "date_format": { "type": ["string", "null"] },
+        "needs_review": { "type": "boolean" },
+        "columns": { "type": "array", "items": { "type": "object", "required": ["index", "header", "role", "confidence"],
+          "properties": { "index": { "type": "integer" }, "header": { "type": ["string", "null"] }, "sample_values": { "type": "array" }, "role": { "type": "string" },
+            "confidence": { "type": "number" }, "alternatives": { "type": "array" }, "overridden": { "type": "boolean" } } } }
+      }
+    },
+    "Transaction": {
+      "type": "object",
+      "required": ["txn_id", "statement_id", "account_id", "posting_order", "display_row", "source_file", "sha256", "line", "account_no",
+                   "ts_utc", "direction", "amount", "balance", "channel", "utr_canonical", "narration_raw", "parse_confidence", "balance_ok", "excluded", "corrections"],
+      "properties": {
+        "txn_id": { "type": "string" }, "statement_id": { "type": "string" }, "account_id": { "type": "string" },
+        "posting_order": { "type": "integer" }, "display_row": { "type": "integer" }, "source_file": { "type": "string" },
+        "sha256": { "$ref": "common.schema.json#/$defs/Sha256" }, "page": { "type": ["number", "null"] }, "line": { "type": "integer" },
+        "account_no": { "type": "string" }, "ts_utc": { "type": ["string", "null"] }, "direction": { "enum": ["DR", "CR", null] },
+        "amount": { "type": ["number", "null"] }, "balance": { "type": ["number", "null"] }, "channel": { "type": "string" },
+        "utr_canonical": { "type": ["string", "null"] }, "narration_raw": { "type": "string" },
+        "parse_confidence": { "type": "number", "minimum": 0, "maximum": 1 }, "balance_ok": { "type": ["boolean", "null"] },
+        "excluded": { "type": "boolean" }, "corrections": { "type": "array" }
+      }
+    },
+    "BalanceCheck": {
+      "type": "object",
+      "required": ["statement_id", "rows_total", "rows_pass", "pass_rate", "failures"],
+      "properties": {
+        "statement_id": { "type": "string" }, "rows_total": { "type": "integer" }, "rows_pass": { "type": "integer" },
+        "pass_rate": { "type": "number", "minimum": 0, "maximum": 1 },
+        "failures": { "type": "array", "items": { "type": "object", "required": ["txn_id", "likely_cause"],
+          "properties": { "txn_id": { "type": "string" }, "expected_balance": { "type": ["number", "null"] }, "read_balance": { "type": ["number", "null"] },
+            "delta": { "type": ["number", "null"] }, "likely_cause": { "type": "string" }, "suggested_fix": { "type": ["object", "null"] } } } }
+      }
+    },
+    "StatementIngestResult": {
+      "type": "object",
+      "required": ["statement", "column_mapping", "transactions", "balance_check"],
+      "properties": {
+        "statement": { "$ref": "#/$defs/Statement" },
+        "column_mapping": { "$ref": "#/$defs/ColumnMapping" },
+        "transactions": { "type": "array", "items": { "$ref": "#/$defs/Transaction" } },
+        "balance_check": { "$ref": "#/$defs/BalanceCheck" },
+        "mapping_review": { "type": ["object", "null"] }
+      }
+    },
+    "Complaint": {
+      "type": "object",
+      "required": ["file", "ack_no", "victim_txns", "indicators"],
+      "properties": {
+        "file": { "type": "string" }, "ack_no": { "type": ["string", "null"] },
+        "complainant": { "type": "string" }, "category": { "type": "string" },
+        "victim_bank": { "type": "string" }, "victim_account": { "type": "string" }, "victim_ifsc": { "type": "string" },
+        "total_loss": { "type": ["number", "null"] },
+        "victim_txns": { "type": "array", "items": { "type": "object", "required": ["utr", "amount"],
+          "properties": { "seq": { "type": "integer" }, "ts_local": { "type": ["string", "null"] }, "mode": { "type": "string" }, "utr": { "type": ["string", "null"] },
+            "amount": { "type": ["number", "null"] }, "beneficiary": { "type": "string" } } } },
+        "indicators": { "type": "array", "items": { "type": "object", "required": ["type", "value"] } }
+      }
+    },
+    "NcrpWorkbook": {
+      "type": "object", "required": ["file", "rows"],
+      "properties": { "file": { "type": "string" }, "sheets": {}, "rows": { "type": "array" }, "skipped": { "type": "string" } }
+    },
+    "NcrpRecords": {
+      "type": "object", "required": ["rows", "count_mismatches"],
+      "properties": { "rows": { "type": "array" }, "count_mismatches": { "type": "array" } }
+    },
+    "ReplyIngestResult": {
+      "type": "object",
+      "required": ["kind", "label", "events", "records"],
+      "properties": {
+        "kind": { "enum": ["bank_kyc", "bank_login", "isp_cgnat", "hosting", "registrar"] },
+        "label": { "type": "string" }, "file": { "type": "string" },
+        "events": { "type": "array" }, "kyc": { "type": "object" }, "records": { "type": "integer" }
+      }
+    }
+  }
+}

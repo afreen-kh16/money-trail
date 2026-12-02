@@ -1,0 +1,9 @@
+{
+  "run_id": "chk_ing_1",
+  "overrides": {},
+  "case": "CONTRACT-CHECK",
+  "file_path": "<abs>/SBI_32784519066_Ramesh.xlsx",
+  "file_sha256": "0bf8264cb183f236dc6d721ac74ec178f2b1f831756f1e994d109d8092877643",
+  "kind": "statement",
+  "file_name": "SBI_32784519066_Ramesh.xlsx"
+}

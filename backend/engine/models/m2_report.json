@@ -1,0 +1,40 @@
+{
+ "crf_train": {
+  "synthetic_narrations": 6000,
+  "holdout_token_f1": 1.0
+ },
+ "full": {
+  "rows": 300,
+  "micro_f1": 0.9985,
+  "tp": 1357,
+  "fp": 2,
+  "fn": 2,
+  "per_label_f1": {
+   "channel": 0.9967,
+   "utr": 1.0,
+   "name": 1.0,
+   "vpa": 1.0,
+   "ifsc": 1.0,
+   "acct_mask": 1.0,
+   "bank": 1.0,
+   "purpose": 0.9951
+  }
+ },
+ "crf_only": {
+  "rows": 300,
+  "micro_f1": 0.9803,
+  "tp": 1318,
+  "fp": 12,
+  "fn": 41,
+  "per_label_f1": {
+   "channel": 0.9967,
+   "utr": 0.983,
+   "name": 0.9908,
+   "vpa": 1.0,
+   "ifsc": 0.9398,
+   "acct_mask": 1.0,
+   "bank": 1.0,
+   "purpose": 0.9182
+  }
+ }
+}

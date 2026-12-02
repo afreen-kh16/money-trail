@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dhansutra.local/contracts/trail.schema.json",
+  "title": "Money trail (contract 1.1)",
+  "$defs": {
+    "LinkEdge": {
+      "description": "result.trail_edges: one linked transfer between two case accounts.",
+      "type": "object",
+      "required": ["edge_id", "from_account", "to_account", "debit_txn_id", "credit_txn_id", "utr", "amount", "ts_utc", "match_type", "p_link", "status"],
+      "properties": {
+        "edge_id": { "type": "string" }, "from_account": { "type": "string" }, "to_account": { "type": "string" },
+        "debit_txn_id": { "type": "string" }, "credit_txn_id": { "type": "string" }, "utr": { "type": ["string", "null"] },
+        "amount": { "type": "number" }, "ts_utc": { "type": ["string", "null"] }, "channel": { "type": ["string", "null"] },
+        "match_type": { "enum": ["utr_exact", "matched_amount_time", "suggested"] }, "p_link": { "type": "number", "minimum": 0, "maximum": 1 },
+        "status": { "enum": ["fact", "candidate"] },
+        "debit_provenance": { "$ref": "common.schema.json#/$defs/Provenance" }, "credit_provenance": { "$ref": "common.schema.json#/$defs/Provenance" }
+      }
+    },
+    "Endpoint": { "type": "object", "properties": { "account_id": { "type": "string" }, "external": { "type": "string" }, "exit_type": { "type": "string" } } },
+    "HopEdge": {
+      "description": "trails[].edges: one hop of one victim's money (root_ = the victim's payment, x_ = an exit).",
+      "type": "object",
+      "required": ["edge_id", "hop_level", "from", "to", "amount", "match_type", "status"],
+      "properties": {
+        "edge_id": { "type": "string" }, "hop_level": { "type": "integer" },
+        "from": { "$ref": "#/$defs/Endpoint" }, "to": { "$ref": "#/$defs/Endpoint" },
+        "debit_txn_id": { "type": ["string", "null"] }, "credit_txn_id": { "type": ["string", "null"] }, "utr": { "type": ["string", "null"] },
+        "amount": { "type": "number" }, "victim_amount": { "type": "number" }, "prorata_amount": { "type": "number" },
+        "ts_utc": { "type": ["string", "null"] }, "channel": { "type": ["string", "null"] },
+        "match_type": { "type": "string" }, "match_score": { "type": "number" }, "status": { "enum": ["fact", "candidate"] },
+        "origin_breakdown": { "type": "array" }, "provenance": { "$ref": "common.schema.json#/$defs/Provenance" }
+      }
+    },
+    "Trail": {
+      "type": "object",
+      "required": ["case", "victim_id", "victim_utrs", "amount", "edges", "exits", "still_in_accounts", "traced_pct"],
+      "properties": {
+        "case": { "type": "string" }, "victim_id": { "type": "string" }, "victim_utrs": { "type": "array", "items": { "type": "string" } },
+        "amount": { "type": "number" }, "rooted_amount": { "type": "number" }, "first_beneficiaries": { "type": "array" },
+        "edge_ids": { "type": "array" }, "edges": { "type": "array", "items": { "$ref": "#/$defs/HopEdge" } },
+        "exits": { "type": "array", "items": { "type": "object", "required": ["type", "amount"] } },
+        "still_in_accounts": { "type": "array", "items": { "type": "object", "required": ["account_id", "amount"] } },
+        "traced_pct": { "type": ["number", "null"] }, "conservation_error_pct": { "type": ["number", "null"] },
+        "accounts_reached": { "type": "array" }, "max_hop": { "type": ["integer", "null"] }
+      }
+    },
+    "TrailResult": {
+      "type": "object", "required": ["trail", "edges"],
+      "properties": { "trail": { "$ref": "#/$defs/Trail" }, "edges": { "type": "array", "items": { "$ref": "#/$defs/HopEdge" } }, "note": { "type": "string" } }
+    }
+  }
+}

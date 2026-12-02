@@ -1,0 +1,110 @@
+{
+  "contract_version": "1.1",
+  "engine_version": "0.1.0",
+  "model_versions": {
+    "M1": "m1-8758d41f57",
+    "M2": "m2-f3d3e7a976",
+    "M3": "m3-4c71855db8",
+    "M6": "m6-5e67a5db54",
+    "M7": "m7-ddeefa3bbe",
+    "M8": "m8-946d8cb035",
+    "M9": "m9-566ee36205",
+    "M10": "m10-6454d1cd7c",
+    "M4": "fifo-libr-1",
+    "M5": "rules-blueprint-11"
+  },
+  "case_memory_version": "cm-empty",
+  "run_id": "chk_ing_4",
+  "overrides_applied": {},
+  "warnings": [],
+  "result": {
+    "file": "complaint_32710267642011_V1.md",
+    "ack_no": "32710267642011",
+    "victim_txns": [
+      {
+        "seq": 1,
+        "ts_local": "2026-09-18T14:05:00",
+        "precision": "minute",
+        "mode": "IMPS",
+        "utr": "626114130614",
+        "utr_form": "rrn",
+        "amount": 50000,
+        "beneficiary": "M/s Shree Ganesh Traders A/c 50200087431926 (HDFC0004821)",
+        "provenance": {
+          "file_name": "complaint_32710267642011_V1.md",
+          "line": 10
+        }
+      },
+      {
+        "seq": 2,
+        "ts_local": "2026-09-23T11:32:00",
+        "precision": "minute",
+        "mode": "NEFT",
+        "utr": "SBINN26266141568",
+        "utr_form": "neft",
+        "amount": 100000,
+        "beneficiary": "M/s Shree Ganesh Traders A/c 50200087431926 (HDFC0004821)",
+        "provenance": {
+          "file_name": "complaint_32710267642011_V1.md",
+          "line": 11
+        }
+      },
+      {
+        "seq": 3,
+        "ts_local": "2026-09-29T12:10:00",
+        "precision": "minute",
+        "mode": "RTGS",
+        "utr": "SBINR20260929000157320",
+        "utr_form": "rtgs",
+        "amount": 200000,
+        "beneficiary": "M/s Shree Ganesh Traders A/c 50200087431926 (HDFC0004821)",
+        "provenance": {
+          "file_name": "complaint_32710267642011_V1.md",
+          "line": 12
+        }
+      },
+      {
+        "seq": 4,
+        "ts_local": "2026-10-06T16:47:00",
+        "precision": "minute",
+        "mode": "IMPS",
+        "utr": "627916173361",
+        "utr_form": "rrn",
+        "amount": 150000,
+        "beneficiary": "M/s Shree Ganesh Traders A/c 50200087431926 (HDFC0004821)",
+        "provenance": {
+          "file_name": "complaint_32710267642011_V1.md",
+          "line": 13
+        }
+      }
+    ],
+    "indicators": [
+      {
+        "type": "domain",
+        "value": "trademaxpro-global.com",
+        "raw": "trademaxpro-global.com"
+      },
+      {
+        "type": "other",
+        "value": "TradeMax Pro app",
+        "raw": "TradeMax Pro app"
+      },
+      {
+        "type": "phone",
+        "value": "+918302447715",
+        "raw": "WhatsApp +91 83024 47715"
+      },
+      {
+        "type": "telegram",
+        "value": "trademaxvipsignals",
+        "raw": "t.me/TradeMaxVIPsignals"
+      }
+    ],
+    "complainant": "Ramesh Kumar Sharma (demo), Jaipur",
+    "category": "Online investment fraud (trading app / website)",
+    "victim_bank": "State Bank of India",
+    "victim_account": "32784519066",
+    "victim_ifsc": "SBIN0010532",
+    "total_loss": 575000
+  }
+}

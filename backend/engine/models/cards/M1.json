@@ -1,0 +1,54 @@
+{
+ "model": "M1",
+ "name": "Layout and column mapper",
+ "purpose": "Read any statement (Excel, CSV, text PDF, scan) into the common schema.",
+ "algorithm": "PaddleOCR PP-OCRv5 (runner-up Tesseract 5) for scans; LightGBM column classifier (runner-up logistic regression) on header char 2\u20134-gram TF-IDF + value statistics; Hungarian assignment; mapping chosen by \u03a3 log p + 5\u00b7Q(balance chain).",
+ "data": "Synthetic statements from 32 layout families (7 bank-like + 25 generic), never the 13 sample statements.",
+ "metrics": {
+  "layout_variants": 32,
+  "statements": 512,
+  "columns": 3376,
+  "lightgbm": {
+   "lobo_accuracy": {
+    "AXIS": 0.9910714285714286,
+    "BOB": 1.0,
+    "HDFC": 1.0,
+    "ICICI": 1.0,
+    "KOTAK": 0.9921875,
+    "PNB": 1.0,
+    "SBI": 0.9910714285714286
+   },
+   "mean": 0.9963329081632654,
+   "all_groups_accuracy": 0.9958530805687204
+  },
+  "logreg": {
+   "lobo_accuracy": {
+    "AXIS": 1.0,
+    "BOB": 0.9910714285714286,
+    "HDFC": 1.0,
+    "ICICI": 1.0,
+    "KOTAK": 0.9921875,
+    "PNB": 1.0,
+    "SBI": 0.9910714285714286
+   },
+   "mean": 0.9963329081632654,
+   "all_groups_accuracy": 0.9958530805687204
+  },
+  "winner": "lightgbm",
+  "temperature": 1.0
+ },
+ "limits": [
+  "Gutter-based PDF columns assume a ruled/aligned table; free-form PDFs need the mapping screen.",
+  "OCR at 300 dpi; PaddleOCR on CPU is slow (~75 s/page); results cached by file hash."
+ ],
+ "failure_modes": [
+  "A statement whose balance column is missing cannot be proven by the chain \u2192 mapping-review record.",
+  "Two rows that close the chain from the same balance are resolved by a 40-step lookahead; deeper ties fall back to date order."
+ ],
+ "date": "2026-11-29",
+ "guardrails": [
+  "facts vs inferences: model outputs are labelled inferences",
+  "never trained on the 13 sample statements",
+  "seeds fixed (config.yaml)"
+ ]
+}

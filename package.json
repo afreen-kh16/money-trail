@@ -1,0 +1,12 @@
+{
+  "name": "dhansutra",
+  "private": true,
+  "description": "DhanSutra (PS05): app + AI Council (Teammate A) and analysis engine (Teammate B)",
+  "scripts": {
+    "setup": "npm --prefix backend install && npm --prefix frontend install && npm --prefix backend run setup:engine",
+    "dev": "node scripts/dev.mjs",
+    "test": "npm --prefix backend test",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix frontend run build && npm --prefix backend start"
+  }
+}

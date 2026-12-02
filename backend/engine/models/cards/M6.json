@@ -1,0 +1,206 @@
+{
+ "model": "M6",
+ "name": "Supervised mule classifier",
+ "purpose": "Probability that an account is a mule, with the top three SHAP reasons.",
+ "algorithm": "LightGBM / XGBoost (CatBoost challenger dropped) with monotone constraints and class weights, Optuna on world-grouped folds; winner by leave-one-typology-out PR-AUC.",
+ "data": "Agent-based simulator: 40 worlds \u00d7 500 accounts, ~8% mules, 7 typologies, 8 look-alikes.",
+ "metrics": {
+  "train_accounts": 14043,
+  "test_accounts": 3529,
+  "heldout_worlds": [
+   "W32",
+   "W33",
+   "W34",
+   "W35",
+   "W36",
+   "W37",
+   "W38",
+   "W39"
+  ],
+  "pos_weight": 10.014117647058823,
+  "trials_per_model": 10,
+  "models": {
+   "lightgbm": {
+    "cv_pr_auc": 1.0,
+    "heldout_pr_auc": 1.0,
+    "recall_top10pct": 1.0,
+    "lookalike_fpr_top10pct": 0.011204481792717087,
+    "lot": {
+     "atm_cashout": {
+      "pr_auc": 1.0,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.0896358543417367
+     },
+     "complicit_shop": {
+      "pr_auc": 0.9945858103900027,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.08776844070961717
+     },
+     "crypto_p2p": {
+      "pr_auc": 1.0,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.08776844070961717
+     },
+     "dormant_sleeper": {
+      "pr_auc": 1.0000000000000002,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.08901338313103019
+     },
+     "fan_in": {
+      "pr_auc": 0.9999999999999999,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.09461562402738874
+     },
+     "pass_through": {
+      "pr_auc": 0.9999999999999998,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.0896358543417367
+     },
+     "round_layering": {
+      "pr_auc": 1.0,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.0837223778400249
+     },
+     "task_collector": {
+      "pr_auc": 1.0,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.0896358543417367
+     }
+    },
+    "lot_mean_pr_auc": 0.9993232262987504,
+    "params": {
+     "n_estimators": 515,
+     "learning_rate": 0.04790244954171051,
+     "num_leaves": 62,
+     "min_child_samples": 27,
+     "subsample": 0.760181814384018,
+     "colsample_bytree": 0.9408282568969095,
+     "reg_lambda": 7.323217965169453,
+     "subsample_freq": 1
+    }
+   },
+   "xgboost": {
+    "cv_pr_auc": 1.0,
+    "heldout_pr_auc": 1.0,
+    "recall_top10pct": 1.0,
+    "lookalike_fpr_top10pct": 0.011204481792717087,
+    "lot": {
+     "atm_cashout": {
+      "pr_auc": 1.0,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.0896358543417367
+     },
+     "complicit_shop": {
+      "pr_auc": 0.9702278626715233,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.08776844070961717
+     },
+     "crypto_p2p": {
+      "pr_auc": 0.9994714587737846,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.08776844070961717
+     },
+     "dormant_sleeper": {
+      "pr_auc": 1.0,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.0896358543417367
+     },
+     "fan_in": {
+      "pr_auc": 0.9999999999999998,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.09399315281668223
+     },
+     "pass_through": {
+      "pr_auc": 0.9999999999999998,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.0896358543417367
+     },
+     "round_layering": {
+      "pr_auc": 1.0,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.08403361344537816
+     },
+     "task_collector": {
+      "pr_auc": 1.0,
+      "recall_top10pct": 1.0,
+      "lookalike_fpr_top10pct": 0.0896358543417367
+     }
+    },
+    "lot_mean_pr_auc": 0.9962124151806635,
+    "params": {
+     "n_estimators": 515,
+     "learning_rate": 0.04790244954171051,
+     "max_depth": 8,
+     "min_child_weight": 6.537856479284015,
+     "subsample": 0.760181814384018,
+     "colsample_bytree": 0.9408282568969095,
+     "reg_lambda": 7.323217965169453
+    }
+   }
+  },
+  "winner": "lightgbm",
+  "with_trail_features_ablation": {
+   "added": [
+    "shared_flagged",
+    "taint_share",
+    "victim_proximity"
+   ],
+   "lot": {
+    "atm_cashout": {
+     "pr_auc": 1.0,
+     "recall_top10pct": 1.0,
+     "lookalike_fpr_top10pct": 0.0896358543417367
+    },
+    "complicit_shop": {
+     "pr_auc": 1.0000000000000002,
+     "recall_top10pct": 1.0,
+     "lookalike_fpr_top10pct": 0.08776844070961717
+    },
+    "crypto_p2p": {
+     "pr_auc": 1.0,
+     "recall_top10pct": 1.0,
+     "lookalike_fpr_top10pct": 0.08776844070961717
+    },
+    "dormant_sleeper": {
+     "pr_auc": 1.0,
+     "recall_top10pct": 1.0,
+     "lookalike_fpr_top10pct": 0.08901338313103019
+    },
+    "fan_in": {
+     "pr_auc": 1.0,
+     "recall_top10pct": 1.0,
+     "lookalike_fpr_top10pct": 0.10364145658263306
+    },
+    "pass_through": {
+     "pr_auc": 1.0,
+     "recall_top10pct": 1.0,
+     "lookalike_fpr_top10pct": 0.0896358543417367
+    },
+    "round_layering": {
+     "pr_auc": 1.0,
+     "recall_top10pct": 1.0,
+     "lookalike_fpr_top10pct": 0.0837223778400249
+    },
+    "task_collector": {
+     "pr_auc": 1.0,
+     "recall_top10pct": 1.0,
+     "lookalike_fpr_top10pct": 0.0896358543417367
+    }
+   },
+   "lot_mean_pr_auc": 1.0
+  }
+ },
+ "limits": [
+  "Trained only on simulated behaviour; real typologies not in the simulator may be missed.",
+  "Uses own-behaviour features only: victim proximity, taint share and shared-flagged counterparties vary with which victims a case holds, so they enter through M5 and the fusion taint term."
+ ],
+ "failure_modes": [
+  "Distribution shift between simulator and a real bank's customer base."
+ ],
+ "date": "2026-11-29",
+ "guardrails": [
+  "facts vs inferences: model outputs are labelled inferences",
+  "never trained on the 13 sample statements",
+  "seeds fixed (config.yaml)"
+ ]
+}

@@ -1,0 +1,1690 @@
+{
+  "entities": [
+    {
+      "entity_id": "ip:203.0.113.200",
+      "type": "ip",
+      "value": "203.0.113.200",
+      "display": "203.0.113.200",
+      "attributes": {
+        "asn": "64502",
+        "as_name": "SHIELDCDN-DEMO",
+        "provider": "ShieldCDN (demo)",
+        "ip_type": "CDN / reverse proxy",
+        "country": "SG",
+        "region": "Singapore",
+        "reverse_dns": "edge-200.shieldcdn.example",
+        "version": "IPv4",
+        "note": "Hides origin. Not the operator's server.",
+        "case": "CASE-A",
+        "source": "resolution of trademaxpro-global.com at complaint time",
+        "in_complaint": true
+      },
+      "is_intermediary": true,
+      "indicative": true,
+      "sources": [
+        {
+          "file_sha256": "8fd48edf9558c5cd92d6feddda940330d308e256e3175c551af3d9c45303c61d",
+          "file_name": "ip_intel.csv",
+          "page": null,
+          "line": 2
+        },
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 4
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 2
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 3
+        },
+        {
+          "file_sha256": "7a0780fed03e85f2f554f418a65f1056e9c6463fa0b2b7e86e7a009ce88e5f90",
+          "file_name": "case_indicators.csv",
+          "page": null,
+          "line": 6
+        }
+      ],
+      "intermediary_kind": "cdn"
+    },
+    {
+      "entity_id": "ip:2001:db8:4f2::200",
+      "type": "ip",
+      "value": "2001:db8:4f2::200",
+      "display": "2001:db8:4f2::200",
+      "attributes": {
+        "asn": "64502",
+        "as_name": "SHIELDCDN-DEMO",
+        "provider": "ShieldCDN (demo)",
+        "ip_type": "CDN / reverse proxy",
+        "country": "SG",
+        "region": "Singapore",
+        "version": "IPv6",
+        "note": "IPv6 of CDN edge"
+      },
+      "is_intermediary": true,
+      "indicative": true,
+      "sources": [
+        {
+          "file_sha256": "8fd48edf9558c5cd92d6feddda940330d308e256e3175c551af3d9c45303c61d",
+          "file_name": "ip_intel.csv",
+          "page": null,
+          "line": 3
+        },
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        }
+      ],
+      "intermediary_kind": "cdn"
+    },
+    {
+      "entity_id": "ip:198.51.100.23",
+      "type": "ip",
+      "value": "198.51.100.23",
+      "display": "198.51.100.23",
+      "attributes": {
+        "asn": "64501",
+        "as_name": "NIMBUSCLOUD-DEMO",
+        "provider": "NimbusCloud VPS (demo)",
+        "ip_type": "Cloud / VPS",
+        "country": "NL",
+        "region": "Amsterdam",
+        "reverse_dns": "vps-23.nimbuscloud.example",
+        "version": "IPv4",
+        "note": "Origin server (admin/pay/goldensunrise/tmx-invest)"
+      },
+      "is_intermediary": false,
+      "indicative": true,
+      "sources": [
+        {
+          "file_sha256": "8fd48edf9558c5cd92d6feddda940330d308e256e3175c551af3d9c45303c61d",
+          "file_name": "ip_intel.csv",
+          "page": null,
+          "line": 4
+        },
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 3
+        },
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 5
+        },
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 9
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 4
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 6
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 7
+        }
+      ],
+      "intermediary_kind": null
+    },
+    {
+      "entity_id": "ip:198.51.100.30",
+      "type": "ip",
+      "value": "198.51.100.30",
+      "display": "198.51.100.30",
+      "attributes": {
+        "asn": "64501",
+        "as_name": "NIMBUSCLOUD-DEMO",
+        "provider": "NimbusCloud VPS (demo)",
+        "ip_type": "Cloud / VPS",
+        "country": "NL",
+        "region": "Amsterdam",
+        "reverse_dns": "mail.trademaxpro-global.com",
+        "version": "IPv4",
+        "note": "Mail server (SPF)"
+      },
+      "is_intermediary": false,
+      "indicative": true,
+      "sources": [
+        {
+          "file_sha256": "8fd48edf9558c5cd92d6feddda940330d308e256e3175c551af3d9c45303c61d",
+          "file_name": "ip_intel.csv",
+          "page": null,
+          "line": 7
+        },
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 5
+        }
+      ],
+      "intermediary_kind": null
+    },
+    {
+      "entity_id": "ip:192.0.2.140",
+      "type": "ip",
+      "value": "192.0.2.140",
+      "display": "192.0.2.140",
+      "attributes": {
+        "asn": "64503",
+        "as_name": "BUDGETHOST-DEMO",
+        "provider": "BudgetHost Shared (demo)",
+        "ip_type": "Shared hosting",
+        "country": "US",
+        "region": "Phoenix",
+        "reverse_dns": "shared140.budgethost.example",
+        "version": "IPv4",
+        "note": "historical only"
+      },
+      "is_intermediary": true,
+      "indicative": true,
+      "sources": [
+        {
+          "file_sha256": "8fd48edf9558c5cd92d6feddda940330d308e256e3175c551af3d9c45303c61d",
+          "file_name": "ip_intel.csv",
+          "page": null,
+          "line": 8
+        },
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 2
+        }
+      ],
+      "intermediary_kind": "shared_hosting"
+    },
+    {
+      "entity_id": "domain:earndaily-tasks.com",
+      "type": "domain",
+      "value": "earndaily-tasks.com",
+      "display": "earndaily-tasks.com",
+      "attributes": {
+        "created": "2026-07-15T00:00:00Z",
+        "expires": "2027-07-15T00:00:00Z",
+        "registrar": "Namecheap, Inc.",
+        "registrant_redacted": true,
+        "case": "CASE-B",
+        "source": "complaint 31810260020419",
+        "in_complaint": true,
+        "domain_risk": 0.9988,
+        "features": {
+          "log_age_days": 4.19,
+          "redacted": 1,
+          "tld_prior": 0.3,
+          "entropy": 3.457,
+          "scam_keywords": 2,
+          "san_count": 2,
+          "reg_to_cert_days": 1,
+          "behind_cdn": 0,
+          "ns_prior": 0.6,
+          "hyphens": 1,
+          "digits": 0,
+          "length": 15
+        }
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "8565171c55bc43675dbbeb7a01611a112ce652b2d61d2bc09fbcc5759fd67f28",
+          "file_name": "earndaily-tasks.com.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 6
+        },
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 7
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 9
+        },
+        {
+          "file_sha256": "7a0780fed03e85f2f554f418a65f1056e9c6463fa0b2b7e86e7a009ce88e5f90",
+          "file_name": "case_indicators.csv",
+          "page": null,
+          "line": 5
+        }
+      ]
+    },
+    {
+      "entity_id": "domain:fintrade-max.com",
+      "type": "domain",
+      "value": "fintrade-max.com",
+      "display": "fintrade-max.com",
+      "attributes": {
+        "created": "2026-07-30T00:00:00Z",
+        "expires": "2027-07-30T00:00:00Z",
+        "registrar": "NameSilo, LLC",
+        "registrant_redacted": true,
+        "domain_risk": 0.9899,
+        "features": {
+          "log_age_days": 3.932,
+          "redacted": 1,
+          "tld_prior": 0.3,
+          "entropy": 3.418,
+          "scam_keywords": 1,
+          "san_count": 2,
+          "reg_to_cert_days": 1,
+          "behind_cdn": 0,
+          "ns_prior": 0.6,
+          "hyphens": 1,
+          "digits": 0,
+          "length": 12
+        }
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "37d37435ac8d88f30a17178748e88fba91c402b777bc189b38b4e077b8910c6a",
+          "file_name": "fintrade-max.com.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 8
+        },
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 4
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 8
+        }
+      ]
+    },
+    {
+      "entity_id": "registrar:NameSilo, LLC",
+      "type": "registrar",
+      "value": "NameSilo, LLC",
+      "display": "NameSilo, LLC",
+      "attributes": {},
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "37d37435ac8d88f30a17178748e88fba91c402b777bc189b38b4e077b8910c6a",
+          "file_name": "fintrade-max.com.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "7c23a15e72259d92cf75f12f1acd2151962577a7d037455c90bdfa39015cb169",
+          "file_name": "goldensunrise-club.com.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "e39ab6c86412e858e6f4f63d870f54fb2ce929036b906e8dcb95e35de903afeb",
+          "file_name": "trademaxpro-global.com.json",
+          "page": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "entity_id": "nameserver:ns1.dnsowl-demo.com",
+      "type": "nameserver",
+      "value": "ns1.dnsowl-demo.com",
+      "display": "ns1.dnsowl-demo.com",
+      "attributes": {},
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "37d37435ac8d88f30a17178748e88fba91c402b777bc189b38b4e077b8910c6a",
+          "file_name": "fintrade-max.com.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "7c23a15e72259d92cf75f12f1acd2151962577a7d037455c90bdfa39015cb169",
+          "file_name": "goldensunrise-club.com.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "c65bc560614a00fa0ba770a1735ba0f2deaf4be2b45f20f773fa74a98c8630ec",
+          "file_name": "tmx-invest.app.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "e39ab6c86412e858e6f4f63d870f54fb2ce929036b906e8dcb95e35de903afeb",
+          "file_name": "trademaxpro-global.com.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "entity_id": "nameserver:ns2.dnsowl-demo.com",
+      "type": "nameserver",
+      "value": "ns2.dnsowl-demo.com",
+      "display": "ns2.dnsowl-demo.com",
+      "attributes": {},
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "37d37435ac8d88f30a17178748e88fba91c402b777bc189b38b4e077b8910c6a",
+          "file_name": "fintrade-max.com.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "7c23a15e72259d92cf75f12f1acd2151962577a7d037455c90bdfa39015cb169",
+          "file_name": "goldensunrise-club.com.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "c65bc560614a00fa0ba770a1735ba0f2deaf4be2b45f20f773fa74a98c8630ec",
+          "file_name": "tmx-invest.app.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "e39ab6c86412e858e6f4f63d870f54fb2ce929036b906e8dcb95e35de903afeb",
+          "file_name": "trademaxpro-global.com.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "entity_id": "domain:goldensunrise-club.com",
+      "type": "domain",
+      "value": "goldensunrise-club.com",
+      "display": "goldensunrise-club.com",
+      "attributes": {
+        "created": "2026-06-11T00:00:00Z",
+        "expires": "2027-06-11T00:00:00Z",
+        "registrar": "NameSilo, LLC",
+        "registrant_redacted": true,
+        "case": "CASE-A",
+        "source": "complaint 31809260013877",
+        "in_complaint": true,
+        "domain_risk": 0.6493,
+        "features": {
+          "log_age_days": 4.605,
+          "redacted": 1,
+          "tld_prior": 0.3,
+          "entropy": 3.614,
+          "scam_keywords": 1,
+          "san_count": 1,
+          "reg_to_cert_days": 50,
+          "behind_cdn": 0,
+          "ns_prior": 0.6,
+          "hyphens": 1,
+          "digits": 0,
+          "length": 18
+        }
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "7c23a15e72259d92cf75f12f1acd2151962577a7d037455c90bdfa39015cb169",
+          "file_name": "goldensunrise-club.com.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 5
+        },
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 4
+        },
+        {
+          "file_sha256": "7a0780fed03e85f2f554f418a65f1056e9c6463fa0b2b7e86e7a009ce88e5f90",
+          "file_name": "case_indicators.csv",
+          "page": null,
+          "line": 3
+        }
+      ]
+    },
+    {
+      "entity_id": "domain:tmx-invest.app",
+      "type": "domain",
+      "value": "tmx-invest.app",
+      "display": "tmx-invest.app",
+      "attributes": {
+        "created": "2026-06-20T00:00:00Z",
+        "expires": "2027-06-20T00:00:00Z",
+        "registrar": "Gname.com Pte. Ltd.",
+        "registrant_redacted": true,
+        "case": "CASE-A",
+        "source": "APK download link in WhatsApp chat (V1)",
+        "in_complaint": true,
+        "domain_risk": 0.9865,
+        "features": {
+          "log_age_days": 4.511,
+          "redacted": 1,
+          "tld_prior": 0.7,
+          "entropy": 3.122,
+          "scam_keywords": 1,
+          "san_count": 2,
+          "reg_to_cert_days": 1,
+          "behind_cdn": 0,
+          "ns_prior": 0.6,
+          "hyphens": 1,
+          "digits": 0,
+          "length": 10
+        }
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "c65bc560614a00fa0ba770a1735ba0f2deaf4be2b45f20f773fa74a98c8630ec",
+          "file_name": "tmx-invest.app.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 9
+        },
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 6
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 7
+        },
+        {
+          "file_sha256": "7a0780fed03e85f2f554f418a65f1056e9c6463fa0b2b7e86e7a009ce88e5f90",
+          "file_name": "case_indicators.csv",
+          "page": null,
+          "line": 4
+        }
+      ]
+    },
+    {
+      "entity_id": "domain:trademaxpro-global.com",
+      "type": "domain",
+      "value": "trademaxpro-global.com",
+      "display": "trademaxpro-global.com",
+      "attributes": {
+        "created": "2026-05-02T00:00:00Z",
+        "expires": "2027-05-02T00:00:00Z",
+        "registrar": "NameSilo, LLC",
+        "registrant_redacted": true,
+        "case": "CASE-A",
+        "source": "complaint 31809260012345",
+        "in_complaint": true,
+        "domain_risk": 0.9997,
+        "features": {
+          "log_age_days": 4.942,
+          "redacted": 1,
+          "tld_prior": 0.3,
+          "entropy": 3.572,
+          "scam_keywords": 2,
+          "san_count": 6,
+          "reg_to_cert_days": 1,
+          "behind_cdn": 1,
+          "ns_prior": 0.6,
+          "hyphens": 1,
+          "digits": 0,
+          "length": 18
+        }
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "e39ab6c86412e858e6f4f63d870f54fb2ce929036b906e8dcb95e35de903afeb",
+          "file_name": "trademaxpro-global.com.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 2
+        },
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 3
+        },
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 4
+        },
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 2
+        },
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 3
+        },
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 5
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 2
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 3
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 4
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 5
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 6
+        },
+        {
+          "file_sha256": "7a0780fed03e85f2f554f418a65f1056e9c6463fa0b2b7e86e7a009ce88e5f90",
+          "file_name": "case_indicators.csv",
+          "page": null,
+          "line": 2
+        }
+      ]
+    },
+    {
+      "entity_id": "subdomain:mail.trademaxpro-global.com",
+      "type": "subdomain",
+      "value": "mail.trademaxpro-global.com",
+      "display": "mail.trademaxpro-global.com",
+      "attributes": {
+        "note": "mail server, same /24 as origin"
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 5
+        }
+      ]
+    },
+    {
+      "entity_id": "subdomain:www.trademaxpro-global.com",
+      "type": "subdomain",
+      "value": "www.trademaxpro-global.com",
+      "display": "www.trademaxpro-global.com",
+      "attributes": {
+        "note": "CDN"
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        },
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 2
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 2
+        }
+      ]
+    },
+    {
+      "entity_id": "subdomain:trademaxpro-global.com.cdn.shieldcdn.example",
+      "type": "subdomain",
+      "value": "trademaxpro-global.com.cdn.shieldcdn.example",
+      "display": "trademaxpro-global.com.cdn.shieldcdn.example",
+      "attributes": {},
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "entity_id": "certificate:9811200451",
+      "type": "certificate",
+      "value": "9811200451",
+      "display": "9811200451",
+      "attributes": {
+        "issuer": "Let's Encrypt R11",
+        "logged_at": "2026-05-03T07:12:00Z",
+        "common_name": "trademaxpro-global.com"
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 2
+        }
+      ]
+    },
+    {
+      "entity_id": "certificate:9811999032",
+      "type": "certificate",
+      "value": "9811999032",
+      "display": "9811999032",
+      "attributes": {
+        "issuer": "Let's Encrypt R11",
+        "logged_at": "2026-07-22T10:01:00Z",
+        "common_name": "trademaxpro-global.com"
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 3
+        }
+      ]
+    },
+    {
+      "entity_id": "subdomain:admin.trademaxpro-global.com",
+      "type": "subdomain",
+      "value": "admin.trademaxpro-global.com",
+      "display": "admin.trademaxpro-global.com",
+      "attributes": {
+        "note": "ORIGIN LEAK (not behind CDN)"
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 3
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 4
+        }
+      ]
+    },
+    {
+      "entity_id": "subdomain:pay.trademaxpro-global.com",
+      "type": "subdomain",
+      "value": "pay.trademaxpro-global.com",
+      "display": "pay.trademaxpro-global.com",
+      "attributes": {
+        "note": "deposit page"
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 3
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 6
+        }
+      ]
+    },
+    {
+      "entity_id": "subdomain:api.trademaxpro-global.com",
+      "type": "subdomain",
+      "value": "api.trademaxpro-global.com",
+      "display": "api.trademaxpro-global.com",
+      "attributes": {
+        "note": "CDN"
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 3
+        },
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 3
+        }
+      ]
+    },
+    {
+      "entity_id": "certificate:9812611190",
+      "type": "certificate",
+      "value": "9812611190",
+      "display": "9812611190",
+      "attributes": {
+        "issuer": "ShieldCDN Demo CA",
+        "logged_at": "2026-08-31T09:20:00Z",
+        "common_name": "trademaxpro-global.com"
+      },
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 5
+        }
+      ]
+    },
+    {
+      "entity_id": "subdomain:*.trademaxpro-global.com",
+      "type": "subdomain",
+      "value": "*.trademaxpro-global.com",
+      "display": "*.trademaxpro-global.com",
+      "attributes": {},
+      "is_intermediary": false,
+      "indicative": false,
+      "sources": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 5
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r23",
+      "from": "domain:trademaxpro-global.com",
+      "to": "registrar:NameSilo, LLC",
+      "type": "registered_with",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "e39ab6c86412e858e6f4f63d870f54fb2ce929036b906e8dcb95e35de903afeb",
+          "file_name": "trademaxpro-global.com.json",
+          "page": null,
+          "line": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r24",
+      "from": "domain:trademaxpro-global.com",
+      "to": "nameserver:ns1.dnsowl-demo.com",
+      "type": "same_ns",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "e39ab6c86412e858e6f4f63d870f54fb2ce929036b906e8dcb95e35de903afeb",
+          "file_name": "trademaxpro-global.com.json",
+          "page": null,
+          "line": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r25",
+      "from": "domain:trademaxpro-global.com",
+      "to": "nameserver:ns2.dnsowl-demo.com",
+      "type": "same_ns",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "e39ab6c86412e858e6f4f63d870f54fb2ce929036b906e8dcb95e35de903afeb",
+          "file_name": "trademaxpro-global.com.json",
+          "page": null,
+          "line": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r26",
+      "from": "domain:trademaxpro-global.com",
+      "to": "ip:203.0.113.200",
+      "type": "resolves_to",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-11-20T06:00:00Z",
+      "valid_to": "2026-11-20T06:00:00Z",
+      "evidence": [
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r27",
+      "from": "domain:trademaxpro-global.com",
+      "to": "ip:2001:db8:4f2::200",
+      "type": "resolves_to",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-11-20T06:00:00Z",
+      "valid_to": "2026-11-20T06:00:00Z",
+      "evidence": [
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r28",
+      "from": "subdomain:mail.trademaxpro-global.com",
+      "to": "domain:trademaxpro-global.com",
+      "type": "mail_server_for",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r29",
+      "from": "ip:198.51.100.30",
+      "to": "domain:trademaxpro-global.com",
+      "type": "spf_sender_for",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r30",
+      "from": "domain:trademaxpro-global.com",
+      "to": "nameserver:ns1.dnsowl-demo.com",
+      "type": "same_ns",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r31",
+      "from": "domain:trademaxpro-global.com",
+      "to": "nameserver:ns2.dnsowl-demo.com",
+      "type": "same_ns",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r45",
+      "from": "subdomain:www.trademaxpro-global.com",
+      "to": "subdomain:trademaxpro-global.com.cdn.shieldcdn.example",
+      "type": "cname_to",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "cf0a4e81ecf4df9d0f64fd255daa43c0c93452193d89b2d2f8f9cd091bb59d35",
+          "file_name": "dns_current_snapshot.json",
+          "page": null,
+          "line": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r46",
+      "from": "domain:trademaxpro-global.com",
+      "to": "ip:192.0.2.140",
+      "type": "resolves_to",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-05-03",
+      "valid_to": "2026-07-21",
+      "evidence": [
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 2
+        }
+      ],
+      "note": "old shared host"
+    },
+    {
+      "relation_id": "r47",
+      "from": "domain:trademaxpro-global.com",
+      "to": "ip:198.51.100.23",
+      "type": "resolves_to",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-07-22",
+      "valid_to": "2026-08-30",
+      "evidence": [
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 3
+        }
+      ],
+      "note": "origin before CDN"
+    },
+    {
+      "relation_id": "r48",
+      "from": "domain:trademaxpro-global.com",
+      "to": "ip:203.0.113.200",
+      "type": "resolves_to",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-08-31",
+      "valid_to": "2026-11-20",
+      "evidence": [
+        {
+          "file_sha256": "904ab00def8940c06472d1cc03c75bb3fc13a5e8d60378720ba59e5a888e33e2",
+          "file_name": "passive_dns_history.csv",
+          "page": null,
+          "line": 4
+        }
+      ],
+      "note": "CDN front"
+    },
+    {
+      "relation_id": "r54",
+      "from": "domain:trademaxpro-global.com",
+      "to": "certificate:9811200451",
+      "type": "same_certificate",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-05-03T07:12:00Z",
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 2
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r55",
+      "from": "subdomain:www.trademaxpro-global.com",
+      "to": "certificate:9811200451",
+      "type": "same_certificate",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-05-03T07:12:00Z",
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 2
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r56",
+      "from": "domain:trademaxpro-global.com",
+      "to": "certificate:9811999032",
+      "type": "same_certificate",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-07-22T10:01:00Z",
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 3
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r57",
+      "from": "subdomain:admin.trademaxpro-global.com",
+      "to": "certificate:9811999032",
+      "type": "same_certificate",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-07-22T10:01:00Z",
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 3
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r58",
+      "from": "subdomain:pay.trademaxpro-global.com",
+      "to": "certificate:9811999032",
+      "type": "same_certificate",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-07-22T10:01:00Z",
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 3
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r59",
+      "from": "subdomain:api.trademaxpro-global.com",
+      "to": "certificate:9811999032",
+      "type": "same_certificate",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-07-22T10:01:00Z",
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 3
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r63",
+      "from": "domain:trademaxpro-global.com",
+      "to": "certificate:9812611190",
+      "type": "same_certificate",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-08-31T09:20:00Z",
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 5
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r64",
+      "from": "subdomain:*.trademaxpro-global.com",
+      "to": "certificate:9812611190",
+      "type": "same_certificate",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": "2026-08-31T09:20:00Z",
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "963ccee076644e198654e042433a4155d49346d3ba008c5a248895230f1b0f93",
+          "file_name": "ct_log_certificates.csv",
+          "page": null,
+          "line": 5
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r69",
+      "from": "subdomain:www.trademaxpro-global.com",
+      "to": "domain:trademaxpro-global.com",
+      "type": "subdomain_of",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 2
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r70",
+      "from": "subdomain:www.trademaxpro-global.com",
+      "to": "ip:203.0.113.200",
+      "type": "resolves_to",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 2
+        }
+      ],
+      "note": "CDN"
+    },
+    {
+      "relation_id": "r71",
+      "from": "subdomain:api.trademaxpro-global.com",
+      "to": "domain:trademaxpro-global.com",
+      "type": "subdomain_of",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 3
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r72",
+      "from": "subdomain:api.trademaxpro-global.com",
+      "to": "ip:203.0.113.200",
+      "type": "resolves_to",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 3
+        }
+      ],
+      "note": "CDN"
+    },
+    {
+      "relation_id": "r73",
+      "from": "subdomain:admin.trademaxpro-global.com",
+      "to": "domain:trademaxpro-global.com",
+      "type": "subdomain_of",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 4
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r74",
+      "from": "subdomain:admin.trademaxpro-global.com",
+      "to": "ip:198.51.100.23",
+      "type": "resolves_to",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 4
+        }
+      ],
+      "note": "ORIGIN LEAK (not behind CDN)"
+    },
+    {
+      "relation_id": "r75",
+      "from": "subdomain:mail.trademaxpro-global.com",
+      "to": "domain:trademaxpro-global.com",
+      "type": "subdomain_of",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 5
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r76",
+      "from": "subdomain:mail.trademaxpro-global.com",
+      "to": "ip:198.51.100.30",
+      "type": "resolves_to",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 5
+        }
+      ],
+      "note": "mail server, same /24 as origin"
+    },
+    {
+      "relation_id": "r77",
+      "from": "subdomain:pay.trademaxpro-global.com",
+      "to": "domain:trademaxpro-global.com",
+      "type": "subdomain_of",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 6
+        }
+      ],
+      "note": null
+    },
+    {
+      "relation_id": "r78",
+      "from": "subdomain:pay.trademaxpro-global.com",
+      "to": "ip:198.51.100.23",
+      "type": "resolves_to",
+      "status": "fact",
+      "confidence": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_sha256": "1d4dd8b97827d710a99c5b50b85f2ff8635c9850eca6189f871f343e83330ad1",
+          "file_name": "subdomains_discovered.csv",
+          "page": null,
+          "line": 6
+        }
+      ],
+      "note": "deposit page"
+    },
+    {
+      "relation_id": "r86",
+      "from": "domain:earndaily-tasks.com",
+      "to": "domain:trademaxpro-global.com",
+      "type": "linked_infrastructure",
+      "status": "inference",
+      "confidence": 0.25,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_name": "M9 link scorer",
+          "line": null
+        }
+      ],
+      "note": "spf_mx_slash24 net24:198.51.100 (0.25)"
+    },
+    {
+      "relation_id": "r89",
+      "from": "domain:fintrade-max.com",
+      "to": "domain:trademaxpro-global.com",
+      "type": "linked_infrastructure",
+      "status": "inference",
+      "confidence": 0.2696,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_name": "M9 link scorer",
+          "line": null
+        }
+      ],
+      "note": "spf_mx_slash24 net24:198.51.100 (0.25); registrar_or_ns nameserver:ns1.dnsowl-demo.com (0.0088); registrar_or_ns registrar:NameSilo, LLC (0.0088); registrar_or_ns nameserver:ns2.dnsowl-demo.com (0.0088)"
+    },
+    {
+      "relation_id": "r91",
+      "from": "domain:goldensunrise-club.com",
+      "to": "domain:trademaxpro-global.com",
+      "type": "linked_infrastructure",
+      "status": "inference",
+      "confidence": 0.6382,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_name": "M9 link scorer",
+          "line": null
+        }
+      ],
+      "note": "dedicated_vps_ip ip:198.51.100.23 (0.5047); spf_mx_slash24 net24:198.51.100 (0.25); registrar_or_ns nameserver:ns1.dnsowl-demo.com (0.0088); registrar_or_ns nameserver:ns2.dnsowl-demo.com (0.0088)"
+    },
+    {
+      "relation_id": "r92",
+      "from": "domain:tmx-invest.app",
+      "to": "domain:trademaxpro-global.com",
+      "type": "linked_infrastructure",
+      "status": "inference",
+      "confidence": 0.635,
+      "valid_from": null,
+      "valid_to": null,
+      "evidence": [
+        {
+          "file_name": "M9 link scorer",
+          "line": null
+        }
+      ],
+      "note": "dedicated_vps_ip ip:198.51.100.23 (0.5047); spf_mx_slash24 net24:198.51.100 (0.25); registrar_or_ns nameserver:ns1.dnsowl-demo.com (0.0088); registrar_or_ns nameserver:ns2.dnsowl-demo.com (0.0088)"
+    }
+  ],
+  "infra_findings": [
+    {
+      "finding_id": "origin_leak:trademaxpro-global.com",
+      "kind": "origin_leak",
+      "summary": "trademaxpro-global.com sits behind a CDN (203.0.113.200, 2001:db8:4f2::200); its origin leaks as 198.51.100.23 via 5 independent signals",
+      "entity_ids": [
+        "domain:trademaxpro-global.com",
+        "ip:198.51.100.23",
+        "ip:198.51.100.30",
+        "ip:203.0.113.200"
+      ],
+      "relation_ids": [],
+      "evidence": {
+        "198.51.100.23": [
+          "CT certificate 9811999032 lists admin.trademaxpro-global.com",
+          "CT certificate 9811999032 lists pay.trademaxpro-global.com",
+          "admin.trademaxpro-global.com resolves outside the CDN (ORIGIN LEAK (not behind CDN))",
+          "passive DNS 2026-07-22–2026-08-30, before the CDN date 2026-08-31",
+          "pay.trademaxpro-global.com resolves outside the CDN (deposit page)"
+        ],
+        "198.51.100.30": [
+          "SPF sender IP outside the CDN",
+          "mail.trademaxpro-global.com resolves outside the CDN (mail server, same /24 as origin)"
+        ],
+        "203.0.113.200": [
+          "CT certificate 9811200451 lists www.trademaxpro-global.com",
+          "CT certificate 9811999032 lists api.trademaxpro-global.com"
+        ]
+      },
+      "confidence": 0.969,
+      "indicative": true
+    },
+    {
+      "finding_id": "pivot:fintrade-max.com",
+      "kind": "pivot_domain",
+      "summary": "fintrade-max.com is in no complaint but links to goldensunrise-club.com (L = 0.58: cert_san, registrar_or_ns, registrar_or_ns)",
+      "entity_ids": [
+        "domain:fintrade-max.com",
+        "domain:goldensunrise-club.com"
+      ],
+      "relation_ids": [],
+      "confidence": 0.5791,
+      "evidence": [
+        {
+          "artifact": "certificate:9812450077",
+          "type": "cert_san",
+          "weight": 0.5678
+        },
+        {
+          "artifact": "nameserver:ns2.dnsowl-demo.com",
+          "type": "registrar_or_ns",
+          "weight": 0.0088
+        },
+        {
+          "artifact": "registrar:NameSilo, LLC",
+          "type": "registrar_or_ns",
+          "weight": 0.0088
+        },
+        {
+          "artifact": "nameserver:ns1.dnsowl-demo.com",
+          "type": "registrar_or_ns",
+          "weight": 0.0088
+        }
+      ],
+      "indicative": false
+    }
+  ]
+}

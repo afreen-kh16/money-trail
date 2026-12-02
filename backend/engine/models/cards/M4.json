@@ -1,0 +1,20 @@
+{
+ "model": "M4",
+ "name": "Trail attribution engine",
+ "purpose": "Follow each victim's rupees hop by hop to the exits.",
+ "algorithm": "FIFO lots with per-source taint vectors, opening balance as a clean lot, lowest-intermediate-balance cap, pro-rata band.",
+ "data": "No training (arithmetic).",
+ "metrics": null,
+ "limits": [
+  "Other victims of the same accounts are taken from NCRP layer-1 rows; unknown victims are treated as clean money."
+ ],
+ "failure_modes": [
+  "Missing statements stop the trail at an 'external \u2014 needs bank request' exit."
+ ],
+ "date": "2026-11-29",
+ "guardrails": [
+  "facts vs inferences: model outputs are labelled inferences",
+  "never trained on the 13 sample statements",
+  "seeds fixed (config.yaml)"
+ ]
+}

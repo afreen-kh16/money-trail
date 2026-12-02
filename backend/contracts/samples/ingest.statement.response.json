@@ -1,0 +1,326 @@
+{
+  "contract_version": "1.1",
+  "engine_version": "0.1.0",
+  "model_versions": {
+    "M1": "m1-8758d41f57",
+    "M2": "m2-f3d3e7a976",
+    "M3": "m3-4c71855db8",
+    "M6": "m6-5e67a5db54",
+    "M7": "m7-ddeefa3bbe",
+    "M8": "m8-946d8cb035",
+    "M9": "m9-566ee36205",
+    "M10": "m10-6454d1cd7c",
+    "M4": "fifo-libr-1",
+    "M5": "rules-blueprint-11"
+  },
+  "case_memory_version": "cm-empty",
+  "run_id": "chk_ing_3",
+  "overrides_applied": {},
+  "warnings": [],
+  "result": {
+    "statement": {
+      "statement_id": "st_b8940c223e67",
+      "file_sha256": "b8940c223e67b96fb77c0dd8aafbdaf83a1d90600acf1ce1823d66f822aca978",
+      "bank": "PNB",
+      "layout_family": "csv",
+      "account": {
+        "account_id": "PNB:4012000100093561",
+        "number": "4012000100093561",
+        "holder": "Sunita Devi (demo)",
+        "ifsc": "PUNB0401200"
+      },
+      "period": {
+        "from": "01-09-2026",
+        "to": "15-11-2026"
+      },
+      "opening_balance": 168000,
+      "closing_balance": 38047,
+      "method": "csv",
+      "rows": 109,
+      "ocr_engine": null
+    },
+    "column_mapping": {
+      "statement_id": "st_b8940c223e67",
+      "amount_mode": "suffix",
+      "date_format": "dd/mm/yyyy",
+      "needs_review": false,
+      "columns": [
+        {
+          "index": 0,
+          "header": "Txn No.",
+          "sample_values": [
+            "S4000011",
+            "S4000015",
+            "S4000023"
+          ],
+          "role": "serial",
+          "confidence": 0.3255,
+          "alternatives": [
+            {
+              "role": "txn_date",
+              "confidence": 0.1609
+            },
+            {
+              "role": "ref",
+              "confidence": 0.0709
+            }
+          ],
+          "overridden": false
+        },
+        {
+          "index": 1,
+          "header": "Txn Date",
+          "sample_values": [
+            "02/09/2026",
+            "02/09/2026",
+            "02/09/2026"
+          ],
+          "role": "txn_date",
+          "confidence": 0.87,
+          "alternatives": [
+            {
+              "role": "value_date",
+              "confidence": 0.01
+            },
+            {
+              "role": "narration",
+              "confidence": 0.01
+            }
+          ],
+          "overridden": false
+        },
+        {
+          "index": 2,
+          "header": "Description",
+          "sample_values": [
+            "UPI:624511102230:d7678@paytm:D MART",
+            "UPI:624517102694:irctc767@okaxis:IRCTC",
+            "UPI:624518102832:d7753@oksbi:D MART"
+          ],
+          "role": "narration",
+          "confidence": 0.87,
+          "alternatives": [
+            {
+              "role": "ref",
+              "confidence": 0.01
+            },
+            {
+              "role": "balance",
+              "confidence": 0.01
+            }
+          ],
+          "overridden": false
+        },
+        {
+          "index": 3,
+          "header": "Branch Name",
+          "sample_values": [
+            "AJMER",
+            "AJMER",
+            "AJMER"
+          ],
+          "role": "branch",
+          "confidence": 0.87,
+          "alternatives": [
+            {
+              "role": "unknown",
+              "confidence": 0.01
+            },
+            {
+              "role": "narration",
+              "confidence": 0.01
+            }
+          ],
+          "overridden": false
+        }
+      ],
+      "selection": {
+        "Q": 1,
+        "log_p": -2.236,
+        "lambda": 5
+      }
+    },
+    "transactions": [
+      {
+        "display_row": 1,
+        "source_file": "PNB_4012000100093561_Sunita.csv",
+        "sha256": "b8940c223e67b96fb77c0dd8aafbdaf83a1d90600acf1ce1823d66f822aca978",
+        "page": null,
+        "line": 10,
+        "cell": null,
+        "account_no": "4012000100093561",
+        "bank": "PNB",
+        "ifsc": "PUNB0401200",
+        "holder": "Sunita Devi (demo)",
+        "statement_id": "st_b8940c223e67",
+        "ts_local": "2026-09-02T11:00:00",
+        "ts_utc": "2026-09-02T05:30:00Z",
+        "ts_precision": "decoded_hour",
+        "value_date": "2026-09-02",
+        "direction": "DR",
+        "amount": 240,
+        "balance": 167760,
+        "channel": "UPI",
+        "utr_raw": "624511102230",
+        "utr_canonical": "624511102230",
+        "utr_decoded_date": "2026-09-02",
+        "cp_name": "D MART",
+        "cp_account_masked": null,
+        "cp_ifsc": null,
+        "cp_vpa": "d7678@paytm",
+        "cp_bank": null,
+        "atm_id": null,
+        "purpose": null,
+        "narration_raw": "UPI:624511102230:d7678@paytm:D MART",
+        "narration_source": "grammar:PNB",
+        "exit_type": null,
+        "flags": [],
+        "excluded": false,
+        "corrections": [],
+        "posting_order": 1,
+        "txn_id": "st_b8940c223e67:1",
+        "balance_ok": true,
+        "parse_confidence": 0.8095,
+        "account_id": "PNB:4012000100093561"
+      },
+      {
+        "display_row": 2,
+        "source_file": "PNB_4012000100093561_Sunita.csv",
+        "sha256": "b8940c223e67b96fb77c0dd8aafbdaf83a1d90600acf1ce1823d66f822aca978",
+        "page": null,
+        "line": 11,
+        "cell": null,
+        "account_no": "4012000100093561",
+        "bank": "PNB",
+        "ifsc": "PUNB0401200",
+        "holder": "Sunita Devi (demo)",
+        "statement_id": "st_b8940c223e67",
+        "ts_local": "2026-09-02T17:00:00",
+        "ts_utc": "2026-09-02T11:30:00Z",
+        "ts_precision": "decoded_hour",
+        "value_date": "2026-09-02",
+        "direction": "DR",
+        "amount": 320,
+        "balance": 167440,
+        "channel": "UPI",
+        "utr_raw": "624517102694",
+        "utr_canonical": "624517102694",
+        "utr_decoded_date": "2026-09-02",
+        "cp_name": "IRCTC",
+        "cp_account_masked": null,
+        "cp_ifsc": null,
+        "cp_vpa": "irctc767@okaxis",
+        "cp_bank": null,
+        "atm_id": null,
+        "purpose": null,
+        "narration_raw": "UPI:624517102694:irctc767@okaxis:IRCTC",
+        "narration_source": "grammar:PNB",
+        "exit_type": null,
+        "flags": [],
+        "excluded": false,
+        "corrections": [],
+        "posting_order": 2,
+        "txn_id": "st_b8940c223e67:2",
+        "balance_ok": true,
+        "parse_confidence": 0.8095,
+        "account_id": "PNB:4012000100093561"
+      },
+      {
+        "display_row": 3,
+        "source_file": "PNB_4012000100093561_Sunita.csv",
+        "sha256": "b8940c223e67b96fb77c0dd8aafbdaf83a1d90600acf1ce1823d66f822aca978",
+        "page": null,
+        "line": 12,
+        "cell": null,
+        "account_no": "4012000100093561",
+        "bank": "PNB",
+        "ifsc": "PUNB0401200",
+        "holder": "Sunita Devi (demo)",
+        "statement_id": "st_b8940c223e67",
+        "ts_local": "2026-09-02T18:00:00",
+        "ts_utc": "2026-09-02T12:30:00Z",
+        "ts_precision": "decoded_hour",
+        "value_date": "2026-09-02",
+        "direction": "DR",
+        "amount": 650,
+        "balance": 166790,
+        "channel": "UPI",
+        "utr_raw": "624518102832",
+        "utr_canonical": "624518102832",
+        "utr_decoded_date": "2026-09-02",
+        "cp_name": "D MART",
+        "cp_account_masked": null,
+        "cp_ifsc": null,
+        "cp_vpa": "d7753@oksbi",
+        "cp_bank": null,
+        "atm_id": null,
+        "purpose": null,
+        "narration_raw": "UPI:624518102832:d7753@oksbi:D MART",
+        "narration_source": "grammar:PNB",
+        "exit_type": null,
+        "flags": [],
+        "excluded": false,
+        "corrections": [],
+        "posting_order": 3,
+        "txn_id": "st_b8940c223e67:3",
+        "balance_ok": true,
+        "parse_confidence": 0.8095,
+        "account_id": "PNB:4012000100093561"
+      },
+      {
+        "display_row": 4,
+        "source_file": "PNB_4012000100093561_Sunita.csv",
+        "sha256": "b8940c223e67b96fb77c0dd8aafbdaf83a1d90600acf1ce1823d66f822aca978",
+        "page": null,
+        "line": 13,
+        "cell": null,
+        "account_no": "4012000100093561",
+        "bank": "PNB",
+        "ifsc": "PUNB0401200",
+        "holder": "Sunita Devi (demo)",
+        "statement_id": "st_b8940c223e67",
+        "ts_local": "2026-09-05T09:00:00",
+        "ts_utc": "2026-09-05T03:30:00Z",
+        "ts_precision": "decoded_hour",
+        "value_date": "2026-09-05",
+        "direction": "DR",
+        "amount": 89,
+        "balance": 166701,
+        "channel": "UPI",
+        "utr_raw": "624809106374",
+        "utr_canonical": "624809106374",
+        "utr_decoded_date": "2026-09-05",
+        "cp_name": "RELIANCE SMA",
+        "cp_account_masked": null,
+        "cp_ifsc": null,
+        "cp_vpa": "reliance1456@okicici",
+        "cp_bank": null,
+        "atm_id": null,
+        "purpose": null,
+        "narration_raw": "UPI:624809106374:reliance1456@okicici:RELIANCE SMA",
+        "narration_source": "grammar:PNB",
+        "exit_type": null,
+        "flags": [],
+        "excluded": false,
+        "corrections": [],
+        "posting_order": 4,
+        "txn_id": "st_b8940c223e67:4",
+        "balance_ok": true,
+        "parse_confidence": 0.8095,
+        "account_id": "PNB:4012000100093561"
+      }
+    ],
+    "balance_check": {
+      "statement_id": "st_b8940c223e67",
+      "rows_total": 109,
+      "rows_pass": 109,
+      "pass_rate": 1,
+      "pass_rate_before_ocr_repair": 1,
+      "ocr_repairs": 0,
+      "closing_balance_matches": true,
+      "failures": []
+    },
+    "mapping_review": null,
+    "warnings": []
+  }
+}

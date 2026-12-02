@@ -1,0 +1,20 @@
+{
+ "model": "M5",
+ "name": "Rule indicator engine",
+ "purpose": "Score the 11 blueprint indicators, each with its transactions.",
+ "algorithm": "Ramp scores, weighted noisy-OR in behavioural and evidence groups, legitimacy dampener \u03b3 = 0.5.",
+ "data": "No training (blueprint defaults).",
+ "metrics": null,
+ "limits": [
+  "Thresholds are blueprint defaults; tuning happens only on simulator worlds."
+ ],
+ "failure_modes": [
+  "Victim proximity (w 0.9) can lift an innocent shop that sold goods to a mule; fusion and the officer must weigh it."
+ ],
+ "date": "2026-11-29",
+ "guardrails": [
+  "facts vs inferences: model outputs are labelled inferences",
+  "never trained on the 13 sample statements",
+  "seeds fixed (config.yaml)"
+ ]
+}

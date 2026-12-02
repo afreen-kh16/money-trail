@@ -1,0 +1,32 @@
+{
+  "contract_version": "1.1",
+  "engine_version": "0.1.0",
+  "model_versions": {
+    "M1": "m1-8758d41f57",
+    "M2": "m2-f3d3e7a976",
+    "M3": "m3-4c71855db8",
+    "M6": "m6-5e67a5db54",
+    "M7": "m7-ddeefa3bbe",
+    "M8": "m8-946d8cb035",
+    "M9": "m9-566ee36205",
+    "M10": "m10-6454d1cd7c",
+    "M4": "fifo-libr-1",
+    "M5": "rules-blueprint-11"
+  },
+  "models_loaded": [
+    "m10_fusion.joblib",
+    "m1_column_mapper.joblib",
+    "m2_crf.joblib",
+    "m3_pair_scorer.joblib",
+    "m6_mule.joblib",
+    "m7_isoforest.joblib",
+    "m8_roles.joblib",
+    "m9_domain_risk.joblib"
+  ],
+  "ocr": {
+    "paddleocr": true,
+    "tesseract": false
+  },
+  "case_memory_version": "cm-empty",
+  "offline": true
+}

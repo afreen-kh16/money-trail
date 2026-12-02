@@ -1,0 +1,109 @@
+{
+ "model": "M8",
+ "name": "Graph risk and role model",
+ "purpose": "Spread risk from victims; tell layering, cash-out, crypto exit and hub apart.",
+ "algorithm": "Amount-weighted Personalized PageRank (\u03b1 0.15, hubs absorbing); GraphSAGE vs GAT vs embedding+LightGBM for roles.",
+ "data": "Pseudonymised NCRP trails (371,521 transfer rows), split by acknowledgement.",
+ "metrics": {
+  "nodes": 250564,
+  "edges": 338786,
+  "label_counts": {
+   "layer": 131854,
+   "frozen": 110976,
+   "cash_out": 7625,
+   "hub": 106,
+   "crypto_exit": 3
+  },
+  "test_acks": 41,
+  "models": {
+   "graphsage": {
+    "macro_f1_all": 0.3084,
+    "macro_f1_supported": 0.3855,
+    "per_class_f1": {
+     "layer": 0.6137,
+     "cash_out": 0.1668,
+     "crypto_exit": 0.0,
+     "hub": 0.3299,
+     "frozen": 0.4317
+    },
+    "test_support": {
+     "layer": 12661,
+     "cash_out": 962,
+     "crypto_exit": 0,
+     "hub": 16,
+     "frozen": 13717
+    }
+   },
+   "gat": {
+    "macro_f1_all": 0.268,
+    "macro_f1_supported": 0.3349,
+    "per_class_f1": {
+     "layer": 0.5699,
+     "cash_out": 0.1403,
+     "crypto_exit": 0.0,
+     "hub": 0.1871,
+     "frozen": 0.4424
+    },
+    "test_support": {
+     "layer": 12661,
+     "cash_out": 962,
+     "crypto_exit": 0,
+     "hub": 16,
+     "frozen": 13717
+    }
+   },
+   "node2vec_lightgbm": {
+    "macro_f1_all": 0.25,
+    "macro_f1_supported": 0.3125,
+    "per_class_f1": {
+     "layer": 0.5041,
+     "cash_out": 0.0771,
+     "crypto_exit": 0.0,
+     "hub": 0.0,
+     "frozen": 0.6687
+    },
+    "test_support": {
+     "layer": 12661,
+     "cash_out": 962,
+     "crypto_exit": 0,
+     "hub": 16,
+     "frozen": 13717
+    },
+    "embedding": "netmf_spectral (node2vec needs pyg-lib, unavailable on Windows)",
+    "note": "transductive: cannot score a new case without retraining"
+   },
+   "node_features_only_lightgbm": {
+    "macro_f1_all": 0.4299,
+    "macro_f1_supported": 0.5374,
+    "per_class_f1": {
+     "layer": 0.6333,
+     "cash_out": 0.1623,
+     "crypto_exit": 0.0,
+     "hub": 0.9143,
+     "frozen": 0.4398
+    },
+    "test_support": {
+     "layer": 12661,
+     "cash_out": 962,
+     "crypto_exit": 0,
+     "hub": 16,
+     "frozen": 13717
+    }
+   }
+  },
+  "winner": "node_features_only_lightgbm",
+  "winner_note": "best macro-F1 (classes with \u2265 5 test nodes) among inductive models"
+ },
+ "limits": [
+  "Roles are shown to the officer but do not change the band."
+ ],
+ "failure_modes": [
+  "Crypto-exit has 3 NCRP nodes, so the role model cannot learn it; layer vs frozen is a bank action, weakly visible in structure."
+ ],
+ "date": "2026-11-29",
+ "guardrails": [
+  "facts vs inferences: model outputs are labelled inferences",
+  "never trained on the 13 sample statements",
+  "seeds fixed (config.yaml)"
+ ]
+}

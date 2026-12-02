@@ -1,0 +1,44 @@
+{
+  "run_id": "chk_run_1",
+  "overrides": {},
+  "ingest_run_ids": [],
+  "files": [
+    {
+      "path": "<abs>/SBI_32784519066_Ramesh.xlsx",
+      "sha256": "0bf8264cb183f236dc6d721ac74ec178f2b1f831756f1e994d109d8092877643",
+      "kind": "statement",
+      "name": "SBI_32784519066_Ramesh.xlsx"
+    },
+    {
+      "path": "<abs>/HDFC_50200087431926_Ms.xlsx",
+      "sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+      "kind": "statement",
+      "name": "HDFC_50200087431926_Ms.xlsx"
+    },
+    {
+      "path": "<abs>/PNB_4012000100093561_Sunita.csv",
+      "sha256": "b8940c223e67b96fb77c0dd8aafbdaf83a1d90600acf1ce1823d66f822aca978",
+      "kind": "statement",
+      "name": "PNB_4012000100093561_Sunita.csv"
+    },
+    {
+      "path": "<abs>/complaint_32710267642011_V1.md",
+      "sha256": "ec4d1b7461f0555923344dfbd7da20bdf78e4fe7139aa279efdb92d5d34f5033",
+      "kind": "complaint",
+      "name": "complaint_32710267642011_V1.md"
+    },
+    {
+      "path": "<abs>/32710267642011_28-10-2026.xlsx",
+      "sha256": "d42ce44eb1fc507f7b431553ab8d1fb7f5ad36f1ffef3141e3c6dfde680bf5b7",
+      "kind": "ncrp_workbook",
+      "name": "32710267642011_28-10-2026.xlsx"
+    },
+    {
+      "path": "<abs>/bank_login_logs_demo_response.csv",
+      "sha256": "c61edac8582a6b4a1f55c802dce8f97857f39c741bebcee401e4760c65a7c4f5",
+      "kind": "bank_login",
+      "name": "bank_login_logs_demo_response.csv"
+    }
+  ],
+  "dry_run": true
+}

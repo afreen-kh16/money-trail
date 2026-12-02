@@ -1,0 +1,24 @@
+{
+ "model": "M7",
+ "name": "Anomaly and sleeper detector",
+ "purpose": "Catch behaviour no rule describes; group accounts that wake together.",
+ "algorithm": "Isolation Forest (challenger LOF); HDBSCAN on Jaccard distance of 6-hour activity bins in the 14 days after waking.",
+ "data": "Simulator accounts (unsupervised).",
+ "metrics": {
+  "heldout_pr_auc": 0.6686265405512325,
+  "n_train": 14043,
+  "lof_heldout_pr_auc": 0.21221287223957466
+ },
+ "limits": [
+  "Clusters are for officer review only, never auto-flagged."
+ ],
+ "failure_modes": [
+  "Accounts active for the whole period never 'wake' and are not clustered."
+ ],
+ "date": "2026-11-29",
+ "guardrails": [
+  "facts vs inferences: model outputs are labelled inferences",
+  "never trained on the 13 sample statements",
+  "seeds fixed (config.yaml)"
+ ]
+}

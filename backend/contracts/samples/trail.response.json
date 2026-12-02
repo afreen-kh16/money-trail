@@ -1,0 +1,456 @@
+{
+  "trail": {
+    "case": "CONTRACT-CHECK",
+    "victim_id": "V1",
+    "victim_utrs": [
+      "626114130614",
+      "SBINN26266141568",
+      "SBINR20260929000157320",
+      "627916173361",
+      "628510189225"
+    ],
+    "amount": 575000,
+    "rooted_amount": 500000,
+    "first_beneficiaries": [
+      "HDFC:50200087431926"
+    ],
+    "edge_ids": [
+      "root_626114130614",
+      "root_SBINN26266141568",
+      "root_SBINR20260929000157320",
+      "root_627916173361",
+      "x_st_6527b3d8975b:10",
+      "x_st_6527b3d8975b:13"
+    ],
+    "edges": [
+      {
+        "edge_id": "root_626114130614",
+        "hop_level": 1,
+        "from": {
+          "external": "victim V1"
+        },
+        "to": {
+          "account_id": "HDFC:50200087431926"
+        },
+        "debit_txn_id": null,
+        "credit_txn_id": "st_6527b3d8975b:9",
+        "utr": "626114130614",
+        "amount": 50000,
+        "victim_amount": 50000,
+        "ts_utc": "2026-09-18T08:30:00Z",
+        "channel": "IMPS",
+        "match_type": "utr_exact",
+        "match_score": 1,
+        "status": "fact",
+        "origin_breakdown": [
+          {
+            "case": "CONTRACT-CHECK",
+            "victim_utr": "626114130614",
+            "amount": 50000
+          }
+        ],
+        "prorata_amount": 50000,
+        "provenance": {
+          "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+          "file_name": "HDFC_50200087431926_Ms.xlsx",
+          "page": null,
+          "line": 18,
+          "txn_id": "st_6527b3d8975b:9"
+        }
+      },
+      {
+        "edge_id": "root_SBINN26266141568",
+        "hop_level": 1,
+        "from": {
+          "external": "victim V1"
+        },
+        "to": {
+          "account_id": "HDFC:50200087431926"
+        },
+        "debit_txn_id": null,
+        "credit_txn_id": "st_6527b3d8975b:32",
+        "utr": "SBINN26266141568",
+        "amount": 100000,
+        "victim_amount": 100000,
+        "ts_utc": "2026-09-22T18:30:00Z",
+        "channel": "NEFT",
+        "match_type": "utr_exact",
+        "match_score": 1,
+        "status": "fact",
+        "origin_breakdown": [
+          {
+            "case": "CONTRACT-CHECK",
+            "victim_utr": "SBINN26266141568",
+            "amount": 100000
+          }
+        ],
+        "prorata_amount": 100000,
+        "provenance": {
+          "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+          "file_name": "HDFC_50200087431926_Ms.xlsx",
+          "page": null,
+          "line": 43,
+          "txn_id": "st_6527b3d8975b:32"
+        }
+      },
+      {
+        "edge_id": "root_SBINR20260929000157320",
+        "hop_level": 1,
+        "from": {
+          "external": "victim V1"
+        },
+        "to": {
+          "account_id": "HDFC:50200087431926"
+        },
+        "debit_txn_id": null,
+        "credit_txn_id": "st_6527b3d8975b:57",
+        "utr": "SBINR20260929000157320",
+        "amount": 200000,
+        "victim_amount": 200000,
+        "ts_utc": "2026-09-28T18:30:00Z",
+        "channel": "RTGS",
+        "match_type": "utr_exact",
+        "match_score": 1,
+        "status": "fact",
+        "origin_breakdown": [
+          {
+            "case": "CONTRACT-CHECK",
+            "victim_utr": "SBINR20260929000157320",
+            "amount": 200000
+          }
+        ],
+        "prorata_amount": 200000,
+        "provenance": {
+          "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+          "file_name": "HDFC_50200087431926_Ms.xlsx",
+          "page": null,
+          "line": 66,
+          "txn_id": "st_6527b3d8975b:57"
+        }
+      },
+      {
+        "edge_id": "root_627916173361",
+        "hop_level": 1,
+        "from": {
+          "external": "victim V1"
+        },
+        "to": {
+          "account_id": "HDFC:50200087431926"
+        },
+        "debit_txn_id": null,
+        "credit_txn_id": "st_6527b3d8975b:75",
+        "utr": "627916173361",
+        "amount": 150000,
+        "victim_amount": 150000,
+        "ts_utc": "2026-10-06T10:30:00Z",
+        "channel": "IMPS",
+        "match_type": "utr_exact",
+        "match_score": 1,
+        "status": "fact",
+        "origin_breakdown": [
+          {
+            "case": "CONTRACT-CHECK",
+            "victim_utr": "627916173361",
+            "amount": 150000
+          }
+        ],
+        "prorata_amount": 150000,
+        "provenance": {
+          "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+          "file_name": "HDFC_50200087431926_Ms.xlsx",
+          "page": null,
+          "line": 84,
+          "txn_id": "st_6527b3d8975b:75"
+        }
+      },
+      {
+        "debit_txn_id": "st_6527b3d8975b:10",
+        "utr": "HDFCN26261130891",
+        "amount": 49020,
+        "victim_amount": 49020,
+        "prorata_amount": 33598.36,
+        "ts_utc": "2026-09-17T18:30:00Z",
+        "channel": "NEFT",
+        "origin_breakdown": [
+          {
+            "case": "CONTRACT-CHECK",
+            "victim_utr": "626114130614",
+            "amount": 49020
+          }
+        ],
+        "provenance": {
+          "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+          "file_name": "HDFC_50200087431926_Ms.xlsx",
+          "page": null,
+          "line": 19,
+          "txn_id": "st_6527b3d8975b:10"
+        },
+        "edge_id": "x_st_6527b3d8975b:10",
+        "hop_level": 2,
+        "from": {
+          "account_id": "HDFC:50200087431926"
+        },
+        "to": {
+          "external": "RAKESH KUMAR",
+          "exit_type": "external_needs_bank_request"
+        },
+        "credit_txn_id": null,
+        "match_type": "external",
+        "match_score": 1,
+        "status": "fact"
+      },
+      {
+        "debit_txn_id": "st_6527b3d8975b:13",
+        "utr": "HDFCN26261131726",
+        "amount": 63930,
+        "victim_amount": 0,
+        "prorata_amount": 6028.62,
+        "ts_utc": "2026-09-17T18:30:00Z",
+        "channel": "NEFT",
+        "origin_breakdown": [],
+        "provenance": {
+          "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+          "file_name": "HDFC_50200087431926_Ms.xlsx",
+          "page": null,
+          "line": 22,
+          "txn_id": "st_6527b3d8975b:13"
+        },
+        "edge_id": "x_st_6527b3d8975b:13",
+        "hop_level": 2,
+        "from": {
+          "account_id": "HDFC:50200087431926"
+        },
+        "to": {
+          "external": "OM SAI MOBILE POIN",
+          "exit_type": "external_needs_bank_request"
+        },
+        "credit_txn_id": null,
+        "match_type": "external",
+        "match_score": 1,
+        "status": "fact"
+      }
+    ],
+    "exits": [
+      {
+        "type": "external_needs_bank_request",
+        "amount": 500000,
+        "prorata_amount": 499999.85
+      }
+    ],
+    "still_in_accounts": [],
+    "traced_pct": 86.96,
+    "conservation_error_pct": 0,
+    "accounts_reached": [
+      "HDFC:50200087431926"
+    ],
+    "max_hop": 2
+  },
+  "edges": [
+    {
+      "edge_id": "root_626114130614",
+      "hop_level": 1,
+      "from": {
+        "external": "victim V1"
+      },
+      "to": {
+        "account_id": "HDFC:50200087431926"
+      },
+      "debit_txn_id": null,
+      "credit_txn_id": "st_6527b3d8975b:9",
+      "utr": "626114130614",
+      "amount": 50000,
+      "victim_amount": 50000,
+      "ts_utc": "2026-09-18T08:30:00Z",
+      "channel": "IMPS",
+      "match_type": "utr_exact",
+      "match_score": 1,
+      "status": "fact",
+      "origin_breakdown": [
+        {
+          "case": "CONTRACT-CHECK",
+          "victim_utr": "626114130614",
+          "amount": 50000
+        }
+      ],
+      "prorata_amount": 50000,
+      "provenance": {
+        "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+        "file_name": "HDFC_50200087431926_Ms.xlsx",
+        "page": null,
+        "line": 18,
+        "txn_id": "st_6527b3d8975b:9"
+      }
+    },
+    {
+      "edge_id": "root_SBINN26266141568",
+      "hop_level": 1,
+      "from": {
+        "external": "victim V1"
+      },
+      "to": {
+        "account_id": "HDFC:50200087431926"
+      },
+      "debit_txn_id": null,
+      "credit_txn_id": "st_6527b3d8975b:32",
+      "utr": "SBINN26266141568",
+      "amount": 100000,
+      "victim_amount": 100000,
+      "ts_utc": "2026-09-22T18:30:00Z",
+      "channel": "NEFT",
+      "match_type": "utr_exact",
+      "match_score": 1,
+      "status": "fact",
+      "origin_breakdown": [
+        {
+          "case": "CONTRACT-CHECK",
+          "victim_utr": "SBINN26266141568",
+          "amount": 100000
+        }
+      ],
+      "prorata_amount": 100000,
+      "provenance": {
+        "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+        "file_name": "HDFC_50200087431926_Ms.xlsx",
+        "page": null,
+        "line": 43,
+        "txn_id": "st_6527b3d8975b:32"
+      }
+    },
+    {
+      "edge_id": "root_SBINR20260929000157320",
+      "hop_level": 1,
+      "from": {
+        "external": "victim V1"
+      },
+      "to": {
+        "account_id": "HDFC:50200087431926"
+      },
+      "debit_txn_id": null,
+      "credit_txn_id": "st_6527b3d8975b:57",
+      "utr": "SBINR20260929000157320",
+      "amount": 200000,
+      "victim_amount": 200000,
+      "ts_utc": "2026-09-28T18:30:00Z",
+      "channel": "RTGS",
+      "match_type": "utr_exact",
+      "match_score": 1,
+      "status": "fact",
+      "origin_breakdown": [
+        {
+          "case": "CONTRACT-CHECK",
+          "victim_utr": "SBINR20260929000157320",
+          "amount": 200000
+        }
+      ],
+      "prorata_amount": 200000,
+      "provenance": {
+        "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+        "file_name": "HDFC_50200087431926_Ms.xlsx",
+        "page": null,
+        "line": 66,
+        "txn_id": "st_6527b3d8975b:57"
+      }
+    },
+    {
+      "edge_id": "root_627916173361",
+      "hop_level": 1,
+      "from": {
+        "external": "victim V1"
+      },
+      "to": {
+        "account_id": "HDFC:50200087431926"
+      },
+      "debit_txn_id": null,
+      "credit_txn_id": "st_6527b3d8975b:75",
+      "utr": "627916173361",
+      "amount": 150000,
+      "victim_amount": 150000,
+      "ts_utc": "2026-10-06T10:30:00Z",
+      "channel": "IMPS",
+      "match_type": "utr_exact",
+      "match_score": 1,
+      "status": "fact",
+      "origin_breakdown": [
+        {
+          "case": "CONTRACT-CHECK",
+          "victim_utr": "627916173361",
+          "amount": 150000
+        }
+      ],
+      "prorata_amount": 150000,
+      "provenance": {
+        "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+        "file_name": "HDFC_50200087431926_Ms.xlsx",
+        "page": null,
+        "line": 84,
+        "txn_id": "st_6527b3d8975b:75"
+      }
+    },
+    {
+      "debit_txn_id": "st_6527b3d8975b:10",
+      "utr": "HDFCN26261130891",
+      "amount": 49020,
+      "victim_amount": 49020,
+      "prorata_amount": 33598.36,
+      "ts_utc": "2026-09-17T18:30:00Z",
+      "channel": "NEFT",
+      "origin_breakdown": [
+        {
+          "case": "CONTRACT-CHECK",
+          "victim_utr": "626114130614",
+          "amount": 49020
+        }
+      ],
+      "provenance": {
+        "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+        "file_name": "HDFC_50200087431926_Ms.xlsx",
+        "page": null,
+        "line": 19,
+        "txn_id": "st_6527b3d8975b:10"
+      },
+      "edge_id": "x_st_6527b3d8975b:10",
+      "hop_level": 2,
+      "from": {
+        "account_id": "HDFC:50200087431926"
+      },
+      "to": {
+        "external": "RAKESH KUMAR",
+        "exit_type": "external_needs_bank_request"
+      },
+      "credit_txn_id": null,
+      "match_type": "external",
+      "match_score": 1,
+      "status": "fact"
+    },
+    {
+      "debit_txn_id": "st_6527b3d8975b:13",
+      "utr": "HDFCN26261131726",
+      "amount": 63930,
+      "victim_amount": 0,
+      "prorata_amount": 6028.62,
+      "ts_utc": "2026-09-17T18:30:00Z",
+      "channel": "NEFT",
+      "origin_breakdown": [],
+      "provenance": {
+        "file_sha256": "6527b3d8975bb3b7f27e1e3d9d13138b2b0189beda672d9a127eed9f60a45093",
+        "file_name": "HDFC_50200087431926_Ms.xlsx",
+        "page": null,
+        "line": 22,
+        "txn_id": "st_6527b3d8975b:13"
+      },
+      "edge_id": "x_st_6527b3d8975b:13",
+      "hop_level": 2,
+      "from": {
+        "account_id": "HDFC:50200087431926"
+      },
+      "to": {
+        "external": "OM SAI MOBILE POIN",
+        "exit_type": "external_needs_bank_request"
+      },
+      "credit_txn_id": null,
+      "match_type": "external",
+      "match_score": 1,
+      "status": "fact"
+    }
+  ]
+}

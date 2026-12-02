@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dhansutra.local/contracts/infra.schema.json",
+  "title": "Infrastructure, correlations, request drafts (contract 1.1)",
+  "$defs": {
+    "Entity": {
+      "type": "object", "required": ["entity_id", "type", "value"],
+      "properties": { "entity_id": { "type": "string" }, "type": { "type": "string" }, "value": { "type": "string" }, "display": { "type": ["string", "null"] },
+        "attributes": { "type": "object" }, "is_intermediary": { "type": "boolean" }, "intermediary_kind": { "type": ["string", "null"] },
+        "indicative": { "type": "boolean" }, "sources": { "type": "array" } }
+    },
+    "Relation": {
+      "type": "object", "required": ["relation_id", "from", "to", "type", "status"],
+      "properties": { "relation_id": { "type": "string" }, "from": { "type": "string" }, "to": { "type": "string" }, "type": { "type": "string" },
+        "status": { "enum": ["fact", "inference"] }, "confidence": { "type": ["number", "null"] }, "evidence": { "type": "array" }, "note": { "type": ["string", "null"] } }
+    },
+    "InfraFinding": {
+      "type": "object", "required": ["finding_id", "kind", "summary", "entity_ids"],
+      "properties": { "finding_id": { "type": "string" }, "kind": { "type": "string" }, "summary": { "type": "string" }, "entity_ids": { "type": "array" },
+        "relation_ids": { "type": "array" }, "confidence": { "type": ["number", "null"] }, "indicative": { "type": "boolean" } }
+    },
+    "Correlation": {
+      "type": "object", "required": ["correlation_id", "strength", "reason", "events"],
+      "properties": { "correlation_id": { "type": "string" }, "strength": { "enum": ["strong", "supporting", "not_attributable", "rejected"] },
+        "summary": { "type": "string" }, "reason": { "type": "string" }, "confidence": { "type": ["number", "null"] }, "label": { "type": "string" },
+        "events": { "type": "array", "items": { "type": "object", "required": ["source", "ts_utc", "ip"],
+          "properties": { "source": { "type": "string" }, "ts_utc": { "type": "string" }, "ts_original": { "type": "string" }, "tz": { "type": "string" },
+            "ip": { "type": "string" }, "port": { "type": ["integer", "null"] } } } } }
+    },
+    "RequestSuggestion": {
+      "type": "object", "required": ["target_type", "org", "identifiers", "draft"],
+      "properties": { "target_type": { "enum": ["bank", "registrar", "hosting", "isp", "telecom"] }, "org": { "type": ["string", "null"] },
+        "identifiers": { "type": "object" }, "period": { "type": ["object", "null"] }, "utr_table": { "type": "array" }, "reason": { "type": "string" },
+        "related_entity_ids": { "type": "array" }, "draft": { "type": "object", "required": ["text"], "properties": { "template": { "type": ["string", "null"] }, "text": { "type": "string" } } },
+        "status": { "type": "string" } }
+    },
+    "InfraResult": {
+      "type": "object", "required": ["entities", "relations", "infra_findings"],
+      "properties": { "entities": { "type": "array", "items": { "$ref": "#/$defs/Entity" } }, "relations": { "type": "array", "items": { "$ref": "#/$defs/Relation" } },
+        "infra_findings": { "type": "array", "items": { "$ref": "#/$defs/InfraFinding" } } }
+    }
+  }
+}

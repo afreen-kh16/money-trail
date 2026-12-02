@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dhansutra.local/contracts/risk.schema.json",
+  "title": "Account risk (contract 1.1)",
+  "$defs": {
+    "Band": { "enum": ["high", "medium", "watch", "low"] },
+    "Indicator": {
+      "type": "object",
+      "required": ["id", "group", "raw", "score", "weight", "evidence_txn_ids"],
+      "properties": {
+        "id": { "$ref": "common.schema.json#/$defs/IndicatorId" }, "label": { "type": "string" },
+        "group": { "enum": ["behavioural", "evidence"] }, "raw": { "type": "number" }, "lo": { "type": "number" }, "hi": { "type": "number" },
+        "weight": { "type": "number" }, "score": { "type": "number", "minimum": 0, "maximum": 1 }, "explanation": { "type": "string" },
+        "evidence_txn_ids": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "AccountRisk": {
+      "type": "object",
+      "required": ["account_id", "is_victim", "indicators", "rule_score", "final_band", "band_source", "band_reason"],
+      "properties": {
+        "account_id": { "type": "string" }, "holder": { "type": ["string", "null"] }, "is_victim": { "type": "boolean" },
+        "indicators": { "type": "array", "minItems": 11, "maxItems": 11, "items": { "$ref": "#/$defs/Indicator" } },
+        "rule_score": { "type": "number", "minimum": 0, "maximum": 1 }, "rule_band": { "type": ["string", "null"] },
+        "ml": { "type": ["object", "null"], "properties": { "p_mule": { "type": "number" }, "model": { "type": "string" }, "reasons": { "type": "array" } } },
+        "anomaly": { "type": ["object", "null"] }, "graph": { "type": ["object", "null"] },
+        "fused": { "type": ["object", "null"], "properties": { "p": { "type": ["number", "null"] }, "terms": { "type": "object" } } },
+        "final_band": { "anyOf": [{ "$ref": "#/$defs/Band" }, { "type": "null" }] },
+        "band_source": { "enum": ["fusion", "rules_only", "victim"] }, "band_reason": { "type": "string" }
+      }
+    },
+    "SleeperCluster": {
+      "type": "object",
+      "required": ["cluster_id", "account_ids", "wake_windows", "confidence"],
+      "properties": { "cluster_id": { "type": "string" }, "account_ids": { "type": "array" }, "wake_windows": { "type": "array" },
+        "shared_counterparties": { "type": "array" }, "shared_features": { "type": "array" }, "confidence": { "type": "number" }, "flagged_for_review": { "type": "boolean" } }
+    }
+  }
+}

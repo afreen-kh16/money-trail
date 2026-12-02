@@ -1,0 +1,32 @@
+{
+ "domain_risk": {
+  "synthetic_domains": 4000,
+  "logreg_auc": 0.9995862184895682,
+  "lightgbm_auc": 0.9993276050455483,
+  "coefficients": {
+   "log_age_days": -2.8,
+   "redacted": 1.014,
+   "tld_prior": 0.835,
+   "entropy": 0.732,
+   "scam_keywords": 1.486,
+   "san_count": 0.401,
+   "reg_to_cert_days": -5.258,
+   "behind_cdn": 0.238,
+   "ns_prior": 0.722,
+   "hyphens": 1.398,
+   "digits": 0.407,
+   "length": 1.324
+  },
+  "note": "synthetic labelled set (no public list supplied; no live lookups allowed)",
+  "winner": "logreg"
+ },
+ "findings": [
+  "origin_leak",
+  "pivot_domain",
+  "cross_case_infra",
+  "cross_case_infra",
+  "cross_case_infra",
+  "registrant_matches_complaint",
+  "registrant_matches_complaint"
+ ]
+}

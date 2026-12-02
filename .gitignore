@@ -1,0 +1,9 @@
+node_modules/
+frontend/dist/
+backend/storage/
+backend/.env
+backend/engine/.venv/
+backend/engine/.secrets/
+backend/engine/store/
+backend/engine/work/
+__pycache__/

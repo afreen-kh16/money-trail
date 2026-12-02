@@ -1,0 +1,33 @@
+{
+ "layout_variants": 32,
+ "statements": 512,
+ "columns": 3376,
+ "lightgbm": {
+  "lobo_accuracy": {
+   "AXIS": 0.9910714285714286,
+   "BOB": 1.0,
+   "HDFC": 1.0,
+   "ICICI": 1.0,
+   "KOTAK": 0.9921875,
+   "PNB": 1.0,
+   "SBI": 0.9910714285714286
+  },
+  "mean": 0.9963329081632654,
+  "all_groups_accuracy": 0.9958530805687204
+ },
+ "logreg": {
+  "lobo_accuracy": {
+   "AXIS": 1.0,
+   "BOB": 0.9910714285714286,
+   "HDFC": 1.0,
+   "ICICI": 1.0,
+   "KOTAK": 0.9921875,
+   "PNB": 1.0,
+   "SBI": 0.9910714285714286
+  },
+  "mean": 0.9963329081632654,
+  "all_groups_accuracy": 0.9958530805687204
+ },
+ "winner": "lightgbm",
+ "temperature": 1.0
+}
